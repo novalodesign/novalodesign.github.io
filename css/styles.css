@@ -34,7 +34,7 @@
   --radius-md: 18px;
   --radius-lg: 26px;
   --container: 1240px;
-  --stage-glow: rgba(213, 179, 124, 0.22);
+  --stage-glow: rgba(213, 179, 124, 0.035);
 }
 
 *, *::before, *::after {
@@ -361,8 +361,8 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   align-items: center;
   overflow: hidden;
   background:
-    radial-gradient(circle at 72% 45%, var(--stage-glow) 0%, rgba(10, 10, 13, 0) 56%),
-    radial-gradient(circle at 12% 18%, rgba(213, 179, 124, 0.08) 0%, rgba(10, 10, 13, 0) 44%),
+    radial-gradient(circle at 72% 45%, rgba(255, 250, 240, 0.025) 0%, rgba(10, 10, 13, 0) 52%),
+    radial-gradient(circle at 12% 18%, rgba(213, 179, 124, 0.03) 0%, rgba(10, 10, 13, 0) 42%),
     var(--bg);
   transition: background 0.8s var(--ease);
 }
@@ -476,7 +476,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   position: absolute;
   inset: -20%;
   pointer-events: none;
-  background: radial-gradient(circle at 50% 48%, var(--stage-glow) 0%, rgba(10, 10, 13, 0) 62%);
+  background: radial-gradient(circle at 50% 48%, rgba(245, 239, 230, 0.03) 0%, rgba(10, 10, 13, 0) 58%);
   transition: background 0.7s var(--ease);
   z-index: 0;
 }
