@@ -12,7 +12,7 @@
   const MODES = [
     {
       id: "basica",
-      label: "01 · Web Básica — 130 €",
+      label: "01 · Web Básica — 180 €",
       img: "img/ejemplo-basica.png",
       lightHex: 0x7fd8be,
       dotColor: "#8CD9C0",
@@ -20,7 +20,7 @@
     },
     {
       id: "profesional",
-      label: "02 · Web Profesional — 180 €",
+      label: "02 · Web Profesional — 250 €",
       img: "img/ejemplo-profesional.png",
       lightHex: 0xe39b6d,
       dotColor: "#E39B6D",
@@ -28,7 +28,7 @@
     },
     {
       id: "avanzada",
-      label: "03 · Web Avanzada — 210 €",
+      label: "03 · Web Avanzada — 300 €",
       img: "img/ejemplo-avanzada.png",
       lightHex: 0xedd6ae,
       dotColor: "#EDD6AE",

@@ -35,7 +35,7 @@
   const SHOWCASE_DATA = {
     basica: {
       name: "Web Básica",
-      price: "130 €",
+      price: "180 €",
       url: "ejemplo-interiores.es / nivel-basica",
       img: "img/ejemplo-basica.png",
       alt: "Ejemplo real anonimizado de Web Básica en ordenador",
@@ -49,7 +49,7 @@
     },
     profesional: {
       name: "Web Profesional",
-      price: "180 €",
+      price: "250 €",
       url: "ejemplo-interiores.es / nivel-profesional",
       img: "img/ejemplo-profesional.png",
       alt: "Ejemplo real anonimizado de Web Profesional en ordenador",
@@ -63,7 +63,7 @@
     },
     avanzada: {
       name: "Web Avanzada",
-      price: "210 €",
+      price: "300 €",
       url: "ejemplo-interiores.es / nivel-avanzada",
       img: "img/ejemplo-avanzada.png",
       alt: "Ejemplo real anonimizado de Web Avanzada en ordenador",
@@ -163,9 +163,9 @@
 
   // ===== WHATSAPP CONFIGURATOR =====
   const PLANS = {
-    basica: { label: "Web Básica", price: 130 },
-    profesional: { label: "Web Profesional", price: 180 },
-    avanzada: { label: "Web Avanzada", price: 210 }
+    basica: { label: "Web Básica", price: 180 },
+    profesional: { label: "Web Profesional", price: 250 },
+    avanzada: { label: "Web Avanzada", price: 300 }
   };
 
   let selectedPlan = "profesional";
