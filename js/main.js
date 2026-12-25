@@ -78,7 +78,10 @@
   };
 
   const showcaseTabs = Array.from(document.querySelectorAll(".showcase-tab"));
-  const showcaseImg = document.getElementById("showcase-img");
+  const showcaseVideos = Array.from(document.querySelectorAll(".showcase-video"));
+  const showcaseScreen = document.getElementById("showcase-screen");
+  const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let showcaseVisible = true;
   const showcaseUrl = document.getElementById("showcase-url");
   const showcaseName = document.getElementById("showcase-plan-name");
   const showcasePrice = document.getElementById("showcase-plan-price");
@@ -99,14 +102,7 @@
       tab.classList.toggle("active", isAct);
       tab.setAttribute("aria-selected", isAct ? "true" : "false");
     });
-    if (showcaseImg) {
-      showcaseImg.style.opacity = "0.25";
-      setTimeout(() => {
-        showcaseImg.src = data.img;
-        showcaseImg.alt = data.alt;
-        showcaseImg.style.opacity = "1";
-      }, 110);
-    }
+    switchShowcaseVideo(key);
     if (showcaseUrl) showcaseUrl.textContent = data.url;
     if (showcaseName) showcaseName.textContent = data.name;
     if (showcasePrice) showcasePrice.textContent = data.price;
@@ -120,6 +116,46 @@
       showcaseCta.dataset.selectPlan = key;
     }
   }
+
+  function safePlay(video) {
+    if (!video || reduceMotion || !showcaseVisible || document.hidden) return;
+    const pr = video.play();
+    if (pr && typeof pr.catch === "function") pr.catch(() => {});
+  }
+
+  function switchShowcaseVideo(key) {
+    showcaseVideos.forEach((video) => {
+      const isAct = video.dataset.plan === key;
+      video.classList.toggle("is-active", isAct);
+      video.setAttribute("aria-hidden", isAct ? "false" : "true");
+      if (isAct) {
+        video.removeAttribute("tabindex");
+      } else {
+        video.setAttribute("tabindex", "-1");
+        video.pause();
+      }
+      try { video.currentTime = 0; } catch (e) {}
+      if (isAct) safePlay(video);
+    });
+  }
+
+  // Pausa los vídeos de ejemplo cuando la sección no está a la vista y reanuda el activo al volver.
+  if (showcaseScreen && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        showcaseVisible = entry.isIntersecting;
+        const active = showcaseVideos.find((v) => v.dataset.plan === activeShowcase);
+        if (!active) return;
+        if (showcaseVisible) safePlay(active);
+        else showcaseVideos.forEach((v) => v.pause());
+      });
+    }, { threshold: 0.2 });
+    io.observe(showcaseScreen);
+  }
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) showcaseVideos.forEach((v) => v.pause());
+    else safePlay(showcaseVideos.find((v) => v.dataset.plan === activeShowcase));
+  });
 
   showcaseTabs.forEach((tab) => {
     tab.addEventListener("click", () => renderShowcase(tab.dataset.plan));
