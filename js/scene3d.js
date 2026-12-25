@@ -14,25 +14,25 @@
       id: "basica",
       label: "01 · Web Básica — 180 €",
       img: "img/ejemplo-basica.png",
-      lightHex: 0x7fd8be,
-      dotColor: "#8CD9C0",
-      glowCss: "rgba(127, 216, 190, 0.22)"
+      lightHex: 0xf2eadc,
+      dotColor: "#D5B37C",
+      glowCss: "rgba(213, 179, 124, 0.04)"
     },
     {
       id: "profesional",
       label: "02 · Web Profesional — 250 €",
       img: "img/ejemplo-profesional.png",
-      lightHex: 0xe39b6d,
-      dotColor: "#E39B6D",
-      glowCss: "rgba(227, 155, 109, 0.24)"
+      lightHex: 0xf2eadc,
+      dotColor: "#D5B37C",
+      glowCss: "rgba(213, 179, 124, 0.04)"
     },
     {
       id: "avanzada",
       label: "03 · Web Avanzada — 300 €",
       img: "img/ejemplo-avanzada.png",
-      lightHex: 0xedd6ae,
-      dotColor: "#EDD6AE",
-      glowCss: "rgba(213, 179, 124, 0.28)"
+      lightHex: 0xf2eadc,
+      dotColor: "#D5B37C",
+      glowCss: "rgba(213, 179, 124, 0.04)"
     }
   ];
 
@@ -44,7 +44,7 @@
     if (stageBadgeText) stageBadgeText.textContent = mode.label;
     if (stageDot) {
       stageDot.style.background = mode.dotColor;
-      stageDot.style.boxShadow = "0 0 12px " + mode.dotColor;
+      stageDot.style.boxShadow = "none";
     }
     if (fallbackImg) fallbackImg.src = mode.img;
     document.documentElement.style.setProperty("--stage-glow", mode.glowCss);
@@ -118,11 +118,11 @@
   fillLight.position.set(-5.0, 2.5, 3.0);
   scene.add(fillLight);
 
-  const rimLight = new THREE.PointLight(MODES[0].lightHex, 3.2, 14);
+  const rimLight = new THREE.PointLight(0xf2eadc, 1.15, 14);
   rimLight.position.set(-2.2, 1.9, -2.4);
   scene.add(rimLight);
 
-  const screenBounce = new THREE.PointLight(MODES[0].lightHex, 1.7, 7);
+  const screenBounce = new THREE.PointLight(0xf5efe6, 0.45, 7);
   screenBounce.position.set(0, 0.85, 0.9);
   scene.add(screenBounce);
 
