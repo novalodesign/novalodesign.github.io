@@ -363,6 +363,8 @@
         </div>
 
         <div class="showcase-layout reveal">
+          <div class="showcase-media">
+            <p class="showcase-video-label"><span class="showcase-video-dot" aria-hidden="true"></span>Recorrido completo en ordenador · Ejemplo anonimizado</p>
           <div class="browser-mock">
             <div class="browser-bar">
               <div class="browser-dots" aria-hidden="true">
@@ -371,9 +373,18 @@
               <span class="browser-url" id="showcase-url">ejemplo-interiores.es / nivel-profesional</span>
               <span style="width:36px" aria-hidden="true"></span>
             </div>
-            <div class="browser-screen">
-              <img id="showcase-img" src="img/ejemplo-profesional.png" alt="Ejemplo real anonimizado de Web Profesional en ordenador">
+            <div class="browser-screen" id="showcase-screen">
+              <video class="showcase-video" data-plan="basica" poster="img/ejemplo-basica.png" autoplay muted loop playsinline controls preload="metadata" aria-label="Recorrido completo en ordenador del ejemplo anonimizado de Web Básica" aria-hidden="true" tabindex="-1">
+                <source src="video/basica-ordenador.mp4" type="video/mp4">
+              </video>
+              <video class="showcase-video is-active" data-plan="profesional" poster="img/ejemplo-profesional.png" autoplay muted loop playsinline controls preload="metadata" aria-label="Recorrido completo en ordenador del ejemplo anonimizado de Web Profesional" aria-hidden="false">
+                <source src="video/profesional-ordenador.mp4" type="video/mp4">
+              </video>
+              <video class="showcase-video" data-plan="avanzada" poster="img/ejemplo-avanzada.png" autoplay muted loop playsinline controls preload="metadata" aria-label="Recorrido completo en ordenador del ejemplo anonimizado de Web Avanzada" aria-hidden="true" tabindex="-1">
+                <source src="video/avanzada-ordenador.mp4" type="video/mp4">
+              </video>
             </div>
+          </div>
           </div>
 
           <aside class="showcase-info">
