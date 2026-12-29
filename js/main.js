@@ -1,6 +1,6 @@
 /* Novalo Design — Interacciones UI (menú móvil, comparador, configurador WhatsApp, FAQ, reveal) */
 (function () {
-  const WHATSAPP_NUM = "34611751707";
+  const WHATSAPP_NUM = "34644629853";
 
   // ===== HEADER SCROLL =====
   const header = document.getElementById("site-header");
