@@ -6,10 +6,41 @@
   <title>Novalo Design — Diseño web a medida para negocios locales</title>
   <link rel="canonical" href="https://novalodesign.es/">
   <meta property="og:url" content="https://novalodesign.es/">
-  <meta name="description" content="Estudio de diseño web a medida para negocios locales en España. Pago único desde 180 € sin cuotas obligatorias y cualquier cambio incluido hasta dejarla a tu gusto.">
+  <meta name="description" content="Estudio de diseño web a medida para negocios locales en España. Página web a medida por 300 € y web con tienda online por 400 €. Pago único sin cuotas obligatorias y cualquier cambio incluido hasta dejarla a tu gusto.">
   <meta name="theme-color" content="#0A0A0D">
   <link rel="icon" type="image/png" href="img/emblema-nd.png">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=20270101-2planes">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Novalo Design",
+  "url": "https://novalodesign.es/",
+  "description": "Estudio de diseño web a medida para negocios locales en España.",
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Planes de diseño web",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "name": "Página web",
+        "price": "300",
+        "priceCurrency": "EUR",
+        "description": "Web a medida de nivel agencia. Pago único, sin cuotas. Diseño premium con animaciones y 3D, perfecta en móvil, WhatsApp, Google Maps, reseñas y SEO básico.",
+        "url": "https://novalodesign.es/#planes"
+      },
+      {
+        "@type": "Offer",
+        "name": "Web con tienda online",
+        "price": "400",
+        "priceCurrency": "EUR",
+        "description": "Todo lo incluido en Página web, más catálogo de productos, cesta y compra desde la web. Pago único, sin cuotas.",
+        "url": "https://novalodesign.es/#planes"
+      }
+    ]
+  }
+}
+  </script>
 </head>
 <body>
 
@@ -83,7 +114,7 @@
           <span class="eyebrow">Estudio de diseño web · España</span>
           <h1 class="hero-title">Webs a medida que hacen que tu negocio <em>destaque.</em></h1>
           <p class="hero-subtitle">
-            Diseñamos páginas web profesionales para negocios locales en España. Pago único sin cuotas obligatorias y cualquier cambio incluido hasta dejarla exactamente a tu gusto.
+            Diseñamos páginas web a medida para negocios locales en España. Pago único sin cuotas obligatorias y cualquier cambio incluido hasta dejarla exactamente a tu gusto.
           </p>
           <div class="hero-ctas">
             <a href="https://wa.me/34644629853?text=Hola%20Novalo%20Design%2C%20quiero%20informaci%C3%B3n%20sobre%20vuestros%20planes%20de%20dise%C3%B1o%20web." class="btn btn-gold" target="_blank" rel="noopener">
@@ -97,7 +128,7 @@
           <div class="hero-pillars">
             <span class="hero-pillar">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-              Pago único desde 180 €
+              Página web por 300 €
             </span>
             <span class="hero-pillar">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
@@ -117,32 +148,27 @@
             <div class="stage-hud-top">
               <span class="stage-badge">
                 <span class="stage-dot" id="stage-dot"></span>
-                <span id="stage-badge-text">01 · Web Básica — 180 €</span>
+                <span id="stage-badge-text">01 · Página web — 300 €</span>
               </span>
               <span class="stage-hint">Vista 3D interactiva</span>
             </div>
-            <canvas id="laptop-canvas" aria-label="Portátil 3D interactivo mostrando los 3 niveles de diseño web de Novalo Design"></canvas>
+            <canvas id="laptop-canvas" aria-label="Portátil 3D interactivo mostrando los 2 planes de diseño web de Novalo Design"></canvas>
             <div class="stage-fallback">
               <div class="stage-fallback-frame">
-                <img id="stage-fallback-img" src="img/ejemplo-basica.png" alt="Vista previa de diseño web Novalo Design">
+                <img id="stage-fallback-img" src="img/ejemplo-avanzada.png" alt="Vista previa de diseño web Novalo Design">
               </div>
             </div>
           </div>
 
-          <div class="stage-controls" role="group" aria-label="Seleccionar nivel mostrado en el portátil 3D">
+          <div class="stage-controls" role="group" aria-label="Seleccionar plan mostrado en el portátil 3D">
             <button type="button" class="stage-btn active" data-mode="0" aria-pressed="true">
               <span class="stage-btn-num">01</span>
-              <span class="stage-btn-label">Básica <span class="stage-btn-price">180 €</span></span>
+              <span class="stage-btn-label">Página web <span class="stage-btn-price">300 €</span></span>
               <span class="stage-btn-bar"></span>
             </button>
             <button type="button" class="stage-btn" data-mode="1" aria-pressed="false">
               <span class="stage-btn-num">02</span>
-              <span class="stage-btn-label">Profesional <span class="stage-btn-price">250 €</span></span>
-              <span class="stage-btn-bar"></span>
-            </button>
-            <button type="button" class="stage-btn" data-mode="2" aria-pressed="false">
-              <span class="stage-btn-num">03</span>
-              <span class="stage-btn-label">Avanzada <span class="stage-btn-price">300 €</span></span>
+              <span class="stage-btn-label">Con tienda online <span class="stage-btn-price">400 €</span></span>
               <span class="stage-btn-bar"></span>
             </button>
           </div>
@@ -214,107 +240,97 @@
       <div class="container">
         <div class="section-head centered reveal">
           <span class="eyebrow">Planes claros</span>
-          <h2 class="section-title">Tres niveles de web, <em>pago único</em> y sin sorpresas.</h2>
+          <h2 class="section-title">Dos planes, <em>pago único</em> y sin sorpresas.</h2>
           <p class="section-lead">
-            Elige el nivel de diseño que mejor encaje con tu negocio. Todos están optimizados para móvil y ordenador y se entregan listos para recibir clientes.
+            Elige la web para presentar tu negocio o la web con tienda para vender tus productos. Las dos tienen el mismo diseño premium de agencia y se diseñan pensando primero en el móvil.
           </p>
         </div>
 
         <div class="plans-grid">
-          <article class="plan-card reveal">
-            <span class="plan-tag">Esencial</span>
-            <h3 class="plan-name">Web Básica</h3>
-            <p class="plan-desc">Limpia y directa, pensada para empezar con una presencia profesional y clara desde el primer día.</p>
-            <div class="plan-price-row">
-              <span class="plan-price">180 €</span>
-              <span class="plan-billing">pago único</span>
-            </div>
-            <ul class="plan-features">
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Botones directos de Llamar y WhatsApp</span>
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Sección clara de servicios</span>
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Horario comercial y mapa de ubicación</span>
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Diseño adaptado a móvil y ordenador</span>
-              </li>
-            </ul>
-            <a href="#configurador" class="btn btn-outline" data-select-plan="basica">Elegir Web Básica</a>
-          </article>
-
           <article class="plan-card featured reveal">
-            <span class="plan-tag">Destacada</span>
-            <h3 class="plan-name">Web Profesional</h3>
-            <p class="plan-desc">Diseño con personalidad propia para diferenciarte de tu competencia y generar más confianza.</p>
-            <div class="plan-price-row">
-              <span class="plan-price">250 €</span>
-              <span class="plan-billing">pago único</span>
-            </div>
-            <ul class="plan-features">
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Todo lo incluido en Web Básica</span>
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Diseño editorial con personalidad propia</span>
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Animación de entrada y transiciones suaves</span>
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Galería visual de trabajos e instalaciones</span>
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Sección de reseñas reales de clientes</span>
-              </li>
-            </ul>
-            <a href="#configurador" class="btn btn-gold" data-select-plan="profesional">Elegir Web Profesional</a>
-          </article>
-
-          <article class="plan-card reveal">
             <span class="plan-tag">Nivel agencia</span>
-            <h3 class="plan-name">Web Avanzada</h3>
-            <p class="plan-desc">Estilo premium completo para negocios que buscan proyectar máximo nivel y facilitar reservas.</p>
+            <h3 class="plan-name">Página web</h3>
+            <p class="plan-desc">Una web a medida para presentar tu negocio, transmitir confianza y recibir mensajes de tus clientes.</p>
             <div class="plan-price-row">
               <span class="plan-price">300 €</span>
-              <span class="plan-billing">pago único</span>
+              <span class="plan-billing">pago único · sin cuotas</span>
             </div>
             <ul class="plan-features">
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Todo lo incluido en Web Profesional</span>
+                <span>Diseño premium a medida con animaciones y 3D</span>
               </li>
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Secuencia interactiva al hacer scroll adaptada a tu negocio</span>
+                <span>Perfecta en móvil y adaptada a ordenador</span>
               </li>
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Reserva de cita interactiva hacia WhatsApp</span>
+                <span>Botón directo de WhatsApp</span>
               </li>
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Sección de equipo y presentación cercana</span>
+                <span>Mapa de Google Maps con tu ubicación</span>
               </li>
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Bloque estructurado para SEO local</span>
+                <span>Sección de reseñas reales de tus clientes</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>SEO básico para ayudarte a aparecer en Google</span>
               </li>
             </ul>
-            <a href="#configurador" class="btn btn-outline" data-select-plan="avanzada">Elegir Web Avanzada</a>
+            <a href="#configurador" class="btn btn-gold" data-select-plan="web">Elegir Página web</a>
           </article>
+
+          <article class="plan-card reveal">
+            <span class="plan-tag">Para vender online</span>
+            <h3 class="plan-name">Web con tienda online</h3>
+            <p class="plan-desc">El mismo diseño premium, con todo lo necesario para mostrar tus productos y venderlos desde tu web.</p>
+            <div class="plan-price-row">
+              <span class="plan-price">400 €</span>
+              <span class="plan-billing">pago único · sin cuotas</span>
+            </div>
+            <ul class="plan-features">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Todo lo incluido en Página web</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Catálogo de productos con fotos y precios</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Cesta de la compra</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Compra directa desde tu web</span>
+              </li>
+            </ul>
+            <a href="#configurador" class="btn btn-outline" data-select-plan="tienda">Elegir Web con tienda online</a>
+          </article>
+        </div>
+
+        <div class="plan-compare reveal">
+          <table>
+            <caption>Compara los dos planes</caption>
+            <thead>
+              <tr>
+                <th scope="col">Qué incluye</th>
+                <th scope="col">Página web<span>300 €</span></th>
+                <th scope="col">Con tienda online<span>400 €</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Diseño premium, animaciones y 3D</th><td class="yes">Incluido</td><td class="yes">Incluido</td></tr>
+              <tr><th scope="row">Móvil, WhatsApp y Google Maps</th><td class="yes">Incluido</td><td class="yes">Incluido</td></tr>
+              <tr><th scope="row">Reseñas y SEO básico</th><td class="yes">Incluido</td><td class="yes">Incluido</td></tr>
+              <tr><th scope="row">Catálogo, cesta y compra online</th><td>No incluido</td><td class="yes">Incluido</td></tr>
+            </tbody>
+          </table>
         </div>
 
         <!-- EXTRAS OPCIONALES -->
@@ -352,39 +368,89 @@
       <div class="container">
         <div class="section-head reveal">
           <span class="eyebrow">Comparativa visual</span>
-          <h2 class="section-title">Mira la diferencia real entre los <em>tres niveles.</em></h2>
+          <h2 class="section-title">Así se ven nuestros <em>dos planes.</em></h2>
           <p class="section-lead">
-            Cambia de pestaña para ver cómo evoluciona un mismo negocio desde la Web Básica hasta la Web Avanzada.
+            Recorre una página web a medida y prueba cómo funcionan el catálogo y la cesta en una tienda online.
           </p>
         </div>
 
-        <div class="showcase-tabs" role="tablist" aria-label="Comparar ejemplos por nivel">
-          <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-plan="basica">Básica (180 €)</button>
-          <button type="button" class="showcase-tab active" role="tab" aria-selected="true" data-plan="profesional">Profesional (250 €)</button>
-          <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-plan="avanzada">Avanzada (300 €)</button>
+        <div class="showcase-tabs" role="tablist" aria-label="Comparar los dos planes">
+          <button type="button" class="showcase-tab active" role="tab" aria-selected="true" data-plan="web">Página web (300 €)</button>
+          <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-plan="tienda">Con tienda online (400 €)</button>
         </div>
 
         <div class="showcase-layout reveal">
           <div class="showcase-media">
-            <p class="showcase-video-label"><span class="showcase-video-dot" aria-hidden="true"></span>Recorrido completo en ordenador · Ejemplo anonimizado</p>
+            <p class="showcase-video-label"><span class="showcase-video-dot" aria-hidden="true"></span><span id="showcase-media-label">Recorrido completo en ordenador · Ejemplo anonimizado</span></p>
           <div class="browser-mock">
             <div class="browser-bar">
               <div class="browser-dots" aria-hidden="true">
                 <span></span><span></span><span></span>
               </div>
-              <span class="browser-url" id="showcase-url">ejemplo-interiores.es / nivel-profesional</span>
+              <span class="browser-url" id="showcase-url">ejemplo-interiores.es / pagina-web</span>
               <span style="width:36px" aria-hidden="true"></span>
             </div>
             <div class="browser-screen" id="showcase-screen">
-              <video class="showcase-video" data-plan="basica" poster="img/ejemplo-basica.png" autoplay muted loop playsinline controls preload="metadata" aria-label="Recorrido completo en ordenador del ejemplo anonimizado de Web Básica" aria-hidden="true" tabindex="-1">
-                <source src="video/basica-ordenador.mp4" type="video/mp4">
-              </video>
-              <video class="showcase-video is-active" data-plan="profesional" poster="img/ejemplo-profesional.png" autoplay muted loop playsinline controls preload="metadata" aria-label="Recorrido completo en ordenador del ejemplo anonimizado de Web Profesional" aria-hidden="false">
-                <source src="video/profesional-ordenador.mp4" type="video/mp4">
-              </video>
-              <video class="showcase-video" data-plan="avanzada" poster="img/ejemplo-avanzada.png" autoplay muted loop playsinline controls preload="metadata" aria-label="Recorrido completo en ordenador del ejemplo anonimizado de Web Avanzada" aria-hidden="true" tabindex="-1">
+              <video class="showcase-video is-active" data-plan="web" poster="img/ejemplo-avanzada.png" autoplay muted loop playsinline controls preload="metadata" aria-label="Recorrido completo en ordenador del ejemplo anonimizado de Página web" aria-hidden="false">
                 <source src="video/avanzada-ordenador.mp4" type="video/mp4">
               </video>
+              <div class="shop-preview" id="shop-preview" hidden>
+                <div class="shop-nav">
+                  <span class="shop-brand">ESTUDIO INTERIORES</span>
+                  <span class="shop-cart-count" id="shop-cart-count">Cesta (1)</span>
+                </div>
+                <div class="shop-layout">
+                  <div class="shop-catalog">
+                    <div class="shop-heading">
+                      <div>
+                        <span class="shop-eyebrow">Colección de láminas</span>
+                        <h4>Llévate estos espacios a casa</h4>
+                      </div>
+                    </div>
+                    <div class="shop-products">
+                  <article class="shop-product">
+                    <img src="img/tienda-atardecer.jpg" alt="Lámina fotográfica: Casa al atardecer" width="640" height="440" loading="lazy">
+                    <div class="shop-product-body">
+                      <h4>Casa al atardecer</h4>
+                      <div class="shop-product-row">
+                        <span class="shop-price">35 €</span>
+                        <button type="button" class="shop-add" data-name="Casa al atardecer" data-price="35" aria-label="Añadir Casa al atardecer a la cesta">Añadir</button>
+                      </div>
+                    </div>
+                  </article>
+<article class="shop-product">
+                    <img src="img/tienda-luz.jpg" alt="Lámina fotográfica: Salón a plena luz" width="640" height="440" loading="lazy">
+                    <div class="shop-product-body">
+                      <h4>Salón a plena luz</h4>
+                      <div class="shop-product-row">
+                        <span class="shop-price">35 €</span>
+                        <button type="button" class="shop-add" data-name="Salón a plena luz" data-price="35" aria-label="Añadir Salón a plena luz a la cesta">Añadir</button>
+                      </div>
+                    </div>
+                  </article>
+<article class="shop-product">
+                    <img src="img/tienda-descanso.jpg" alt="Lámina fotográfica: Un rincón de calma" width="640" height="440" loading="lazy">
+                    <div class="shop-product-body">
+                      <h4>Un rincón de calma</h4>
+                      <div class="shop-product-row">
+                        <span class="shop-price">45 €</span>
+                        <button type="button" class="shop-add" data-name="Un rincón de calma" data-price="45" aria-label="Añadir Un rincón de calma a la cesta">Añadir</button>
+                      </div>
+                    </div>
+                  </article>
+                    </div>
+                  </div>
+                  <div class="shop-cart">
+                    <h4>Tu cesta</h4>
+                    <ul id="shop-cart-items"></ul>
+                    <p class="shop-empty" id="shop-empty" hidden>Tu cesta está vacía.</p>
+                    <div class="shop-total"><span>Subtotal</span><strong id="shop-total">35 €</strong></div>
+                    <button type="button" class="shop-checkout" id="shop-checkout">Comprar</button>
+                    <button type="button" class="shop-clear" id="shop-clear">Vaciar cesta</button>
+                    <p id="shop-status" class="shop-status" role="status" aria-live="polite">Ejemplo sin compras reales.</p>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
           </div>
@@ -392,36 +458,24 @@
           <aside class="showcase-info">
             <div>
               <div class="showcase-meta">
-                <h3 class="showcase-plan-name" id="showcase-plan-name">Web Profesional</h3>
-                <span class="showcase-plan-price" id="showcase-plan-price">250 €</span>
+                <h3 class="showcase-plan-name" id="showcase-plan-name">Página web</h3>
+                <span class="showcase-plan-price" id="showcase-plan-price">300 €</span>
               </div>
               <p class="showcase-summary" id="showcase-summary" style="margin-top:16px">
-                Un salto visual inmediato con identidad editorial propia, ritmo cuidado y prueba social real para diferenciarte de la competencia local.
+                Web a medida de nivel agencia: diseño premium con animaciones y 3D, perfecta en móvil y preparada para que tus clientes te encuentren y te escriban.
               </p>
               <ul class="showcase-points" id="showcase-points" style="margin-top:20px">
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Diseño con personalidad propia y paleta a medida</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Animación de entrada suave y detalles visuales cuidados</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Galería destacada de trabajos o instalaciones</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Bloque de reseñas reales de clientes</span>
-                </li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Diseño premium con animaciones y 3D, perfecto en móvil</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Botón de WhatsApp y mapa de Google Maps</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Sección de reseñas reales de tus clientes</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>SEO básico para ayudarte a aparecer en Google</span></li>
               </ul>
             </div>
 
             <div>
-              <a href="#configurador" class="btn btn-gold" id="showcase-select-btn" data-select-plan="profesional" style="width:100%">Quiero este nivel para mi negocio</a>
-              <p class="showcase-caption" style="margin-top:14px">
-                Ejemplo real anonimizado sobre un estudio de interiorismo para mostrar el salto visual entre niveles.
+              <a href="#configurador" class="btn btn-gold" id="showcase-select-btn" data-select-plan="web" style="width:100%">Quiero este plan para mi negocio</a>
+              <p class="showcase-caption" id="showcase-caption" style="margin-top:14px">
+                Ejemplo anonimizado de un estudio de interiorismo.
               </p>
             </div>
           </aside>
@@ -444,7 +498,7 @@
           <article class="step-card reveal">
             <div class="step-num">01</div>
             <h3>Escríbenos por WhatsApp</h3>
-            <p>Nos dices el nombre de tu negocio, a qué te dedicas y qué nivel de web te encaja mejor. Todo directo desde el móvil.</p>
+            <p>Nos dices el nombre de tu negocio, a qué te dedicas y si necesitas una página web o una tienda online. Todo directo desde el móvil.</p>
           </article>
           <article class="step-card reveal">
             <div class="step-num">02</div>
@@ -474,19 +528,15 @@
         <div class="config-box reveal">
           <div>
             <div class="config-group">
-              <span class="config-label">1. Elige tu nivel de web</span>
+              <span class="config-label">1. Elige tu plan</span>
               <div class="config-plans" role="group" aria-label="Elegir plan">
-                <button type="button" class="config-plan-btn" data-plan="basica" aria-pressed="false">
-                  <strong>Web Básica</strong>
-                  <span>180 € · pago único</span>
-                </button>
-                <button type="button" class="config-plan-btn active" data-plan="profesional" aria-pressed="true">
-                  <strong>Web Profesional</strong>
-                  <span>250 € · pago único</span>
-                </button>
-                <button type="button" class="config-plan-btn" data-plan="avanzada" aria-pressed="false">
-                  <strong>Web Avanzada</strong>
+                <button type="button" class="config-plan-btn active" data-plan="web" aria-pressed="true">
+                  <strong>Página web</strong>
                   <span>300 € · pago único</span>
+                </button>
+                <button type="button" class="config-plan-btn" data-plan="tienda" aria-pressed="false">
+                  <strong>Web con tienda online</strong>
+                  <span>400 € · pago único</span>
                 </button>
               </div>
             </div>
@@ -529,8 +579,8 @@
               <h3 class="summary-title">Resumen de tu selección</h3>
               <div class="summary-lines">
                 <div class="summary-line">
-                  <span id="sum-plan-label">Web Profesional (pago único)</span>
-                  <strong id="sum-plan-price">250 €</strong>
+                  <span id="sum-plan-label">Página web (pago único)</span>
+                  <strong id="sum-plan-price">300 €</strong>
                 </div>
                 <div class="summary-line" id="sum-extra-line" style="display:none">
                   <span id="sum-extra-label">Extra</span>
@@ -539,12 +589,12 @@
               </div>
               <div class="summary-total">
                 <span>Pago único por tu web</span>
-                <strong id="sum-total">250 €</strong>
+                <strong id="sum-total">300 €</strong>
               </div>
             </div>
 
             <div class="summary-preview" id="sum-preview">
-              «Hola Novalo Design, me interesa una Web Profesional (250 € pago único) para mi negocio. ¿Podemos ver una propuesta visual sin compromiso?»
+              «Hola Novalo Design, me interesa el plan Página web (300 € pago único) para mi negocio. ¿Podemos ver una propuesta visual sin compromiso?»
             </div>
 
             <a href="https://wa.me/34644629853" id="wa-config-btn" class="btn btn-gold" target="_blank" rel="noopener" style="width:100%">
@@ -569,12 +619,24 @@
         <div class="faq-list">
           <div class="faq-item reveal">
             <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>¿Qué diferencia hay entre los dos planes?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                Página web (300 €) es una web premium a medida, con animaciones y 3D, perfecta en móvil, botón de WhatsApp, Google Maps, reseñas y SEO básico. Web con tienda online (400 €) incluye todo eso y añade un catálogo de productos, una cesta y la posibilidad de comprar desde tu web.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false">
               <span>¿De verdad es un pago único sin cuotas obligatorias?</span>
               <span class="faq-plus" aria-hidden="true">+</span>
             </button>
             <div class="faq-panel">
               <div class="faq-panel-inner">
-                Sí. Los tres planes (180 €, 250 € y 300 €) son de pago único. Solo pagarías un extra si decides añadir un dominio .es propio (20 €/año) o el mantenimiento opcional (15 €/mes), nunca de forma obligatoria.
+                Sí. Los dos planes, Página web (300 €) y Web con tienda online (400 €), son de pago único. Solo pagarías un extra si decides añadir un dominio .es propio (20 €/año) o el mantenimiento opcional (15 €/mes), nunca de forma obligatoria.
               </div>
             </div>
           </div>
@@ -664,7 +726,7 @@
   </footer>
 
   <script src="js/three.min.js"></script>
-  <script src="js/scene3d.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/scene3d.js?v=20270101-2planes"></script>
+  <script src="js/main.js?v=20270101-2planes"></script>
 </body>
 </html>
