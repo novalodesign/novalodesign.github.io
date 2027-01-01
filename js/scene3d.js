@@ -11,25 +11,17 @@
 
   const MODES = [
     {
-      id: "basica",
-      label: "01 · Web Básica — 180 €",
-      img: "img/ejemplo-basica.png",
-      lightHex: 0xf2eadc,
-      dotColor: "#D5B37C",
-      glowCss: "rgba(213, 179, 124, 0.04)"
-    },
-    {
-      id: "profesional",
-      label: "02 · Web Profesional — 250 €",
-      img: "img/ejemplo-profesional.png",
-      lightHex: 0xf2eadc,
-      dotColor: "#D5B37C",
-      glowCss: "rgba(213, 179, 124, 0.04)"
-    },
-    {
-      id: "avanzada",
-      label: "03 · Web Avanzada — 300 €",
+      id: "web",
+      label: "01 · Página web — 300 €",
       img: "img/ejemplo-avanzada.png",
+      lightHex: 0xf2eadc,
+      dotColor: "#D5B37C",
+      glowCss: "rgba(213, 179, 124, 0.04)"
+    },
+    {
+      id: "tienda",
+      label: "02 · Web con tienda online — 400 €",
+      img: "img/ejemplo-tienda.png",
       lightHex: 0xf2eadc,
       dotColor: "#D5B37C",
       glowCss: "rgba(213, 179, 124, 0.04)"

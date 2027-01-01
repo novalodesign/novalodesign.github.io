@@ -33,46 +33,36 @@
 
   // ===== SHOWCASE COMPARATOR =====
   const SHOWCASE_DATA = {
-    basica: {
-      name: "Web Básica",
-      price: "180 €",
-      url: "ejemplo-interiores.es / nivel-basica",
-      img: "img/ejemplo-basica.png",
-      alt: "Ejemplo real anonimizado de Web Básica en ordenador",
-      summary: "Limpia, directa y muy rápida de leer. Pensada para que cualquier cliente que te encuentre en Google entienda qué haces y te llame o escriba por WhatsApp al instante.",
-      points: [
-        "Diseño claro con botones visibles de Llamar y WhatsApp",
-        "Servicios bien estructurados sin distracciones",
-        "Horario comercial y mapa interactivo de ubicación",
-        "Pago único sin cuotas obligatorias"
+    "web": {
+      "name": "Página web",
+      "price": "300 €",
+      "url": "ejemplo-interiores.es / pagina-web",
+      "img": "img/ejemplo-avanzada.png",
+      "alt": "Ejemplo anonimizado de Página web en ordenador",
+      "media": "Recorrido completo en ordenador · Ejemplo anonimizado",
+      "caption": "Ejemplo anonimizado de un estudio de interiorismo.",
+      "summary": "Web a medida de nivel agencia: diseño premium con animaciones y 3D, perfecta en móvil y preparada para que tus clientes te encuentren y te escriban.",
+      "points": [
+        "Diseño premium con animaciones y 3D, perfecto en móvil",
+        "Botón de WhatsApp y mapa de Google Maps",
+        "Sección de reseñas reales de tus clientes",
+        "SEO básico para ayudarte a aparecer en Google"
       ]
     },
-    profesional: {
-      name: "Web Profesional",
-      price: "250 €",
-      url: "ejemplo-interiores.es / nivel-profesional",
-      img: "img/ejemplo-profesional.png",
-      alt: "Ejemplo real anonimizado de Web Profesional en ordenador",
-      summary: "Un salto visual inmediato con identidad editorial propia, ritmo cuidado y prueba social real para diferenciarte de la competencia local.",
-      points: [
-        "Diseño con personalidad propia y paleta a medida",
-        "Animación de entrada suave y detalles visuales cuidados",
-        "Galería destacada de trabajos o instalaciones",
-        "Bloque de reseñas reales de clientes"
-      ]
-    },
-    avanzada: {
-      name: "Web Avanzada",
-      price: "300 €",
-      url: "ejemplo-interiores.es / nivel-avanzada",
-      img: "img/ejemplo-avanzada.png",
-      alt: "Ejemplo real anonimizado de Web Avanzada en ordenador",
-      summary: "Acabado de agencia de alto nivel: composición a pantalla completa, navegación multi-sección y herramientas interactivas para captar citas mejor cualificadas.",
-      points: [
-        "Estilo premium completo con menú de varias secciones",
-        "Reserva de cita interactiva directa hacia tu WhatsApp",
-        "Sección de equipo para generar cercanía y confianza",
-        "Bloque dedicado para reforzar el SEO local en Google"
+    "tienda": {
+      "name": "Web con tienda online",
+      "price": "400 €",
+      "url": "ejemplo-interiores.es / tienda",
+      "img": "img/ejemplo-tienda.png",
+      "alt": "Ejemplo ilustrativo de tienda online",
+      "media": "Ejemplo interactivo · Prueba la cesta",
+      "caption": "Ejemplo ilustrativo de una tienda online. Los precios de los productos son ficticios y no se realiza ninguna compra.",
+      "summary": "Todo lo incluido en Página web, más una tienda online donde tus clientes eligen productos, los añaden a la cesta y compran desde la propia web.",
+      "points": [
+        "Todo lo incluido en Página web",
+        "Catálogo de productos con fotos y precios",
+        "Cesta de la compra",
+        "Compra directa desde tu web"
       ]
     }
   };
@@ -91,7 +81,7 @@
 
   const checkSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>';
 
-  let activeShowcase = "profesional";
+  let activeShowcase = "web";
 
   function renderShowcase(key) {
     const data = SHOWCASE_DATA[key];
@@ -103,6 +93,13 @@
       tab.setAttribute("aria-selected", isAct ? "true" : "false");
     });
     switchShowcaseVideo(key);
+    const shopPreview = document.getElementById("shop-preview");
+    if (shopPreview) shopPreview.hidden = key !== "tienda";
+    if (showcaseScreen) showcaseScreen.classList.toggle("is-shop", key === "tienda");
+    const mediaLabel = document.getElementById("showcase-media-label");
+    const caption = document.getElementById("showcase-caption");
+    if (mediaLabel) mediaLabel.textContent = data.media;
+    if (caption) caption.textContent = data.caption;
     if (showcaseUrl) showcaseUrl.textContent = data.url;
     if (showcaseName) showcaseName.textContent = data.name;
     if (showcasePrice) showcasePrice.textContent = data.price;
@@ -134,7 +131,6 @@
         video.setAttribute("tabindex", "-1");
         video.pause();
       }
-      try { video.currentTime = 0; } catch (e) {}
       if (isAct) safePlay(video);
     });
   }
@@ -161,14 +157,74 @@
     tab.addEventListener("click", () => renderShowcase(tab.dataset.plan));
   });
 
+  // ===== EJEMPLO INTERACTIVO DE TIENDA =====
+  const shopPreview = document.getElementById("shop-preview");
+  if (shopPreview) {
+    const addButtons = Array.from(shopPreview.querySelectorAll(".shop-add"));
+    const cartItems = document.getElementById("shop-cart-items");
+    const cartCount = document.getElementById("shop-cart-count");
+    const cartTotal = document.getElementById("shop-total");
+    const cartEmpty = document.getElementById("shop-empty");
+    const checkout = document.getElementById("shop-checkout");
+    const clear = document.getElementById("shop-clear");
+    const status = document.getElementById("shop-status");
+    let cart = {};
+
+    function renderCart() {
+      cartItems.textContent = "";
+      let count = 0;
+      let total = 0;
+      Object.keys(cart).forEach((name) => {
+        const item = cart[name];
+        count += item.qty;
+        total += item.qty * item.price;
+        const li = document.createElement("li");
+        const label = document.createElement("span");
+        label.textContent = item.qty + " × " + name;
+        const price = document.createElement("span");
+        price.textContent = item.qty * item.price + " €";
+        li.append(label, price);
+        cartItems.appendChild(li);
+      });
+      cartCount.textContent = "Cesta (" + count + ")";
+      cartTotal.textContent = total + " €";
+      cartEmpty.hidden = count !== 0;
+      checkout.disabled = count === 0;
+      clear.disabled = count === 0;
+    }
+
+    function addItem(btn) {
+      const name = btn.dataset.name;
+      if (!cart[name]) cart[name] = { price: Number(btn.dataset.price), qty: 0 };
+      cart[name].qty += 1;
+    }
+
+    addButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        addItem(btn);
+        status.textContent = "Producto añadido. Ejemplo sin compras reales.";
+        renderCart();
+      });
+    });
+    clear.addEventListener("click", () => {
+      cart = {};
+      status.textContent = "Ejemplo sin compras reales.";
+      renderCart();
+    });
+    checkout.addEventListener("click", () => {
+      status.textContent = "Así finalizaría la compra tu cliente. Este ejemplo no realiza cobros.";
+    });
+    if (addButtons[0]) addItem(addButtons[0]);
+    renderCart();
+  }
+
   // ===== WHATSAPP CONFIGURATOR =====
   const PLANS = {
-    basica: { label: "Web Básica", price: 180 },
-    profesional: { label: "Web Profesional", price: 250 },
-    avanzada: { label: "Web Avanzada", price: 300 }
+    web: { label: "Página web", price: 300 },
+    tienda: { label: "Web con tienda online", price: 400 }
   };
 
-  let selectedPlan = "profesional";
+  let selectedPlan = "web";
 
   const planButtons = Array.from(document.querySelectorAll(".config-plan-btn"));
   const chkDomain = document.getElementById("chk-domain");
@@ -188,7 +244,7 @@
   const waConfigBtn = document.getElementById("wa-config-btn");
 
   function updateConfigurator() {
-    const plan = PLANS[selectedPlan] || PLANS.profesional;
+    const plan = PLANS[selectedPlan] || PLANS.web;
     const hasMaint = chkMaint && chkMaint.checked;
     const hasDomain = chkDomain && chkDomain.checked && !hasMaint;
 
@@ -233,7 +289,7 @@
     }
 
     const biz = businessInput ? businessInput.value.trim() : "";
-    let msg = "Hola Novalo Design, me interesa una " + plan.label + " (" + plan.price + " € pago único)";
+    let msg = "Hola Novalo Design, me interesa el plan " + plan.label + " (" + plan.price + " € pago único)";
     if (biz) {
       msg += " para mi negocio: " + biz + ".";
     } else {
