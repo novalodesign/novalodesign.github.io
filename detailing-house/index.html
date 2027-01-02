@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Detailingcarhouse · Detailing y lavado de coches en Puertollano</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="description" content="Detailingcarhouse en Puertollano: lavado premium, pulido y corrección, protección cerámica y limpieza interior. C. Córdoba, 39. 5,0 en Google con 18 reseñas.">
+  <meta name="theme-color" content="#070E18">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <canvas id="car-canvas" aria-label="Modelo 3D interactivo de detailing"></canvas>
+  <div class="stage-vignette" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <a href="#inicio" class="brand-mark">Detailingcarhouse</a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#paso-lavado">Proceso</a>
+      <a href="#tratamientos-3d">3D Interactivo</a>
+      <a href="#galeria">El taller</a>
+      <a href="#resenas">Reseñas</a>
+      <a href="#contacto">Cita</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap">
+        <div class="hero-copy">
+          <span class="kicker">Puertollano · C. Córdoba, 39</span>
+          <h1>
+            <span class="hero-line">Cuidado que</span>
+            <span class="hero-line">se nota, brillo</span>
+            <span class="hero-line">que impacta</span>
+          </h1>
+          <p class="hero-sub">
+            Lavado premium, pulido y corrección de pintura, protección cerámica y limpieza interior al detalle con Julián en Puertollano.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="https://wa.me/34674478367?text=Hola%20Juli%C3%A1n%2C%20quer%C3%ADa%20pedir%20cita%20para%20el%20coche" target="_blank" rel="noopener">
+              Pedir cita por WhatsApp
+            </a>
+            <a class="btn-secondary" href="#tratamientos-3d">Probar en 3D</a>
+          </div>
+          <div class="hero-meta">
+            <span>5,0 ★ en Google · 18 reseñas</span>
+            <span>Tel. 674 47 83 67</span>
+            <span>@detailingcarhouse_</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-step" id="paso-lavado">
+      <div class="wrap">
+        <div class="story-card reveal-up">
+          <div class="step-num">Paso 01 · Lavado premium</div>
+          <h2>Limpieza exterior sin atajos</h2>
+          <p>
+            Cada coche entra en el taller para un lavado minucioso de carrocería, llantas y detalles. Maquinaria y productos de primera calidad para dejar la base impoluta antes de cualquier tratamiento.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-step align-right" id="paso-pulido">
+      <div class="wrap">
+        <div class="story-card reveal-up">
+          <div class="step-num">Paso 02 · Pulido y corrección</div>
+          <h2>Brillo espejo bajo luz de taller</h2>
+          <p>
+            Bajo la iluminación hexagonal del taller revisamos cada panel para pulir y corregir la pintura, devolviendo profundidad y un acabado que parece sacado de fábrica.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-step" id="paso-ceramico">
+      <div class="wrap">
+        <div class="story-card reveal-up">
+          <div class="step-num">Paso 03 · Protección cerámica</div>
+          <h2>Protección real en carretera</h2>
+          <p>
+            Sellado cerámico sobre la carrocería para multiplicar la repelencia y facilitar cada lavado. Como cuentan nuestros clientes en Google, ni los mosquitos se pegan en carretera.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="configurator-3d" id="tratamientos-3d">
+      <div class="wrap config-top">
+        <span class="kicker">Explora cada servicio en tiempo real</span>
+        <div class="section-head">
+          <h2>Elige un tratamiento</h2>
+        </div>
+        <span class="drag-hint">Arrastra el coche para girarlo 360°</span>
+      </div>
+
+      <div class="wrap">
+        <div class="config-bottom">
+          <div class="t3d-readout">
+            <span class="step-num" id="t3d-tag">02 · PULIDO Y CORRECCIÓN</span>
+            <h3 id="t3d-title">CORRECCIÓN DE PINTURA</h3>
+            <p id="t3d-desc">Recupera la profundidad y el brillo espejo de la carrocería eliminando marcas superficiales.</p>
+          </div>
+          <div class="t3d-controls" role="group" aria-label="Seleccionar tratamiento 3D">
+            <button type="button" class="t3d-btn" data-treatment="lavado" aria-pressed="false">Lavado premium</button>
+            <button type="button" class="t3d-btn is-active" data-treatment="pulido" aria-pressed="true">Pulido y corrección</button>
+            <button type="button" class="t3d-btn" data-treatment="ceramico" aria-pressed="false">Protección cerámica</button>
+            <button type="button" class="t3d-btn" data-treatment="interior" aria-pressed="false">Limpieza interior</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="solid-section" id="galeria">
+      <div class="wrap">
+        <div class="stats-grid">
+          <div class="stat-card reveal-up">
+            <div class="stat-num" data-count="5.0" data-suffix=" ★">5,0 ★</div>
+            <div class="stat-label">Valoración media en Google</div>
+          </div>
+          <div class="stat-card reveal-up">
+            <div class="stat-num" data-count="18" data-suffix="">18</div>
+            <div class="stat-label">Reseñas reales de clientes en Puertollano</div>
+          </div>
+          <div class="stat-card reveal-up">
+            <div class="stat-num" data-count="6" data-suffix=" días">6 días</div>
+            <div class="stat-label">Abierto de lunes a sábado</div>
+          </div>
+        </div>
+
+        <div class="section-head reveal-up">
+          <span class="kicker">Fotos reales de nuestro local en C. Córdoba, 39</span>
+          <h2>El taller por dentro</h2>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gal-item wide reveal-up">
+            <img src="img/g0.webp" alt="Hyundai terminado en el taller de Detailingcarhouse" loading="lazy">
+            <figcaption>Hyundai tras el paso por el taller</figcaption>
+          </figure>
+          <figure class="gal-item wide reveal-up">
+            <img src="img/g7.webp" alt="Interior del taller con luces hexagonales en Puertollano" loading="lazy">
+            <figcaption>Iluminación hexagonal en C. Córdoba, 39</figcaption>
+          </figure>
+          <figure class="gal-item reveal-up">
+            <img src="img/g1.webp" alt="Mercedes en el taller de Detailingcarhouse" loading="lazy">
+            <figcaption>Mercedes en acabado exterior</figcaption>
+          </figure>
+          <figure class="gal-item reveal-up">
+            <img src="img/g2.webp" alt="Volkswagen en el taller de Detailingcarhouse" loading="lazy">
+            <figcaption>Volkswagen tras detailing completo</figcaption>
+          </figure>
+          <figure class="gal-item reveal-up">
+            <img src="img/g6.webp" alt="Interior del coche después de la limpieza en Detailingcarhouse" loading="lazy">
+            <figcaption>Interior y tapicería tras limpieza</figcaption>
+          </figure>
+          <figure class="gal-item reveal-up">
+            <img src="img/g3.webp" alt="BMW en el taller de Detailingcarhouse" loading="lazy">
+            <figcaption>BMW en zona de inspección</figcaption>
+          </figure>
+          <figure class="gal-item reveal-up">
+            <img src="img/g4.webp" alt="Renault en el taller de Detailingcarhouse" loading="lazy">
+            <figcaption>Renault listo para entrega</figcaption>
+          </figure>
+          <figure class="gal-item reveal-up">
+            <img src="img/g5.webp" alt="Volvo en el taller de Detailingcarhouse" loading="lazy">
+            <figcaption>Volvo tras lavado y protección</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="solid-section" id="servicios">
+      <div class="wrap">
+        <div class="section-head reveal-up">
+          <span class="kicker">Qué hacemos en Detailingcarhouse</span>
+          <h2>Servicios del taller</h2>
+        </div>
+
+        <div class="services-grid">
+          <article class="svc-card reveal-up">
+            <span class="svc-num">01</span>
+            <h3>Lavado premium</h3>
+            <p>Lavado a fondo de exterior, llantas y remates para dejar el coche impoluto y con el brillo que se nota.</p>
+          </article>
+          <article class="svc-card reveal-up">
+            <span class="svc-num">02</span>
+            <h3>Limpieza interior</h3>
+            <p>Salpicadero, asientos, cuero, Alcántara, acolchados, moqueta y tapicería tratados con detalle.</p>
+          </article>
+          <article class="svc-card reveal-up">
+            <span class="svc-num">03</span>
+            <h3>Pulido y corrección</h3>
+            <p>Pulido y corrección de la pintura para recuperar el brillo y la nitidez de la carrocería.</p>
+          </article>
+          <article class="svc-card reveal-up">
+            <span class="svc-num">04</span>
+            <h3>Protección cerámica</h3>
+            <p>Tratamiento cerámico que protege la pintura y ayuda a que suciedad y mosquitos no se adhieran.</p>
+          </article>
+          <article class="svc-card reveal-up">
+            <span class="svc-num">05</span>
+            <h3>Desinfección</h3>
+            <p>Desinfección completa del habitáculo para dejar el interior limpio y fresco.</p>
+          </article>
+          <article class="svc-card reveal-up">
+            <span class="svc-num">06</span>
+            <h3>Detalles que marcan la diferencia</h3>
+            <p>Trato cercano con Julián, trabajo minucioso y productos de primera calidad en cada entrega.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="solid-section" id="resenas">
+      <div class="wrap">
+        <div class="section-head reveal-up">
+          <span class="kicker">5,0 ★ en Google · 18 reseñas reales</span>
+          <h2>Lo que dicen nuestros clientes</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal-up">
+            <div>
+              <div class="review-stars">★★★★★</div>
+              <blockquote>«Sin lugar a dudas hacía falta un local así en Puertollano. Un trabajo minucioso, en mi caso Julián trató mi Passat Highline con asientos de cuero Alcántara y parece sacado de fábrica. Por fuera ha quedado impoluto, además de que con el tratamiento que le aplica, no se me han pegado los mosquitos en carretera. 10/10»</blockquote>
+            </div>
+            <div>
+              <div class="review-author">Sergio</div>
+              <div class="review-meta">Reseña en Google</div>
+            </div>
+          </article>
+
+          <article class="review-card reveal-up">
+            <div>
+              <div class="review-stars">★★★★★</div>
+              <blockquote>«He quedado muy satisfecho con el servicio. El coche ha quedado impecable, con un nivel de limpieza y detalle excelente, y se nota el cuidado y la dedicación que ponen en su trabajo. Además, el trato ha sido muy profesional y amable en todo momento.»</blockquote>
+            </div>
+            <div>
+              <div class="review-author">Raúl Expósito González</div>
+              <div class="review-meta">Reseña en Google</div>
+            </div>
+          </article>
+
+          <article class="review-card reveal-up">
+            <div>
+              <div class="review-stars">★★★★★</div>
+              <blockquote>«Atención, trato y trabajo realizado de diez!!! El coche ha quedado como nuevo. Muy contenta por haberos encontrado. Lo recomiendo cien por cien. Gracias Julián!!!»</blockquote>
+            </div>
+            <div>
+              <div class="review-author">Alicia Garcia Rodríguez</div>
+              <div class="review-meta">Reseña en Google</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="solid-section" id="contacto">
+      <div class="wrap">
+        <div class="section-head reveal-up">
+          <span class="kicker">Reserva tu cita con Julián</span>
+          <h2>Horario y dirección</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-box reveal-up">
+            <h3 style="margin:0 0 12px;font-family:var(--font-display);font-size:32px;text-transform:uppercase;color:var(--ink-strong);">Detailingcarhouse</h3>
+            <p style="margin:0 0 18px;">C. Córdoba, 39 · 13500 Puertollano, Ciudad Real</p>
+            <p style="margin:0 0 24px;">Teléfono y WhatsApp: <strong style="color:var(--ink-strong);">674 47 83 67</strong> · Instagram: <strong style="color:var(--ink-strong);">@detailingcarhouse_</strong></p>
+            <div class="hero-actions">
+              <a class="btn-primary" href="https://wa.me/34674478367?text=Hola%20Juli%C3%A1n%2C%20quer%C3%ADa%20pedir%20cita%20para%20el%20coche" target="_blank" rel="noopener">
+                Pedir cita por WhatsApp
+              </a>
+              <a class="btn-secondary" href="tel:+34674478367">Llamar 674 47 83 67</a>
+              <a class="btn-secondary" href="https://www.google.com/maps/search/?api=1&query=Detailingcarhouse%20C.%20C%C3%B3rdoba%2039%20Puertollano" target="_blank" rel="noopener">Cómo llegar</a>
+            </div>
+          </div>
+
+          <div class="contact-box reveal-up">
+            <table class="hours-table" aria-label="Horario de apertura">
+              <tr><td>Lunes</td><td>9:00–14:00 · 16:00–20:30</td></tr>
+              <tr><td>Martes</td><td>8:00–14:00 · 16:00–20:30</td></tr>
+              <tr><td>Miércoles</td><td>8:00–14:00 · 16:00–20:30</td></tr>
+              <tr><td>Jueves</td><td>8:00–14:00 · 16:00–20:30</td></tr>
+              <tr><td>Viernes</td><td>8:00–14:00 · 16:00–20:00</td></tr>
+              <tr><td>Sábado</td><td>8:00–15:00</td></tr>
+              <tr><td>Domingo</td><td>Cerrado</td></tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>Detailingcarhouse · C. Córdoba, 39, Puertollano (Ciudad Real)</span>
+      <span>Tel. 674 47 83 67 · @detailingcarhouse_</span>
+    </div>
+  </footer>
+
+  <a class="floating-cta" href="https://wa.me/34674478367?text=Hola%20Juli%C3%A1n%2C%20quer%C3%ADa%20pedir%20cita%20para%20el%20coche" target="_blank" rel="noopener" aria-label="Pedir cita por WhatsApp">
+    Pedir cita · WhatsApp
+  </a>
+
+  <script>
+    window.__SITE_3D__ = {
+      bgHex: 0x070E18,
+      paintTint: 0xFFFFFF,
+      paintHex: 0xB81D24,
+      lightHex: 0xD8E8F8,
+      warmHex: 0xFFD9B8
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
