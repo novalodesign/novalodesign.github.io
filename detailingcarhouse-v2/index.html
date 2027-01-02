@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Detailingcarhouse — Puertollano | Cuidado que se nota, brillo que impacta</title>
+  <meta name="description" content="Detailingcarhouse en Puertollano (Ciudad Real). Lavado premium, pulido y corrección de pintura, protección cerámica y limpieza interior. 5,0 estrellas en Google.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2307111C'/%3E%3Cpolygon points='16,4 27,10 27,22 16,28 5,22 5,10' fill='none' stroke='%23E8EFF5' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body class="intro-active">
+  <!-- Minimal navigation (zero accent color) -->
+  <header class="site-header" id="siteHeader">
+    <a href="#inicio" class="brand-mark" aria-label="Detailingcarhouse inicio">
+      <svg class="brand-hex" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+        <polygon points="12,2 21,7 21,17 12,22 3,17 3,7" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      </svg>
+      <span>DETAILINGCARHOUSE</span>
+    </a>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a href="#correccion">Pulido</a>
+      <a href="#taller">Taller real</a>
+      <a href="#proceso">Servicios</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- Fixed 3D Studio Viewport (Portada + Star Moment) -->
+  <div class="stage-bg" id="stageBg" aria-hidden="true">
+    <canvas id="webglCanvas"></canvas>
+    <!-- Fallback image for no-WebGL or weak mobile devices -->
+    <div class="hero-fallback" id="heroFallback">
+      <img src="./img/hero-fallback.webp" alt="Coupé deportivo negro bajo luces hexagonales de estudio" loading="eager">
+    </div>
+    <div class="stage-vignette"></div>
+  </div>
+
+  <!-- Intro Skip Cue (only visible while intro runs) -->
+  <div class="intro-ui" id="introUi" role="status" aria-live="polite">
+    <button type="button" class="intro-skip" id="introSkipBtn">Toca o desplaza para saltar</button>
+  </div>
+
+  <main id="inicio">
+    <!-- SCROLL STAGE 1 & 2: 3D Studio Portada + Star Moment (Pulido) -->
+    <div class="stage-3d" id="stage3d">
+      <!-- Section 1: Portada -->
+      <section class="hero-section" id="portada" aria-label="Portada">
+        <div class="hero-copy" id="heroCopy">
+          <p class="eyebrow">Puertollano · 5,0 / 5 en Google (18 reseñas)</p>
+          <h1 class="display-xl">DETAILING<br>CARHOUSE</h1>
+          <p class="hero-slogan">Cuidado que se nota, brillo que impacta.</p>
+          <p class="hero-sub">Detailing automotriz en C. Córdoba 39. Lavado premium, corrección de pintura bajo luz hexagonal, protección cerámica e interior de fábrica.</p>
+          <div class="hero-actions">
+            <a class="cta-primary" href="https://wa.me/34674478367?text=Hola%20Juli%C3%A1n%2C%20quiero%20pedir%20cita%20en%20Detailingcarhouse" target="_blank" rel="noopener noreferrer">
+              Pedir cita por WhatsApp
+            </a>
+            <a class="cta-secondary" href="#taller">Ver trabajos reales</a>
+          </div>
+        </div>
+        <div class="scroll-cue" id="scrollCue" aria-hidden="true">
+          <span>Desliza para ver el pulido</span>
+          <i class="scroll-line"></i>
+        </div>
+      </section>
+
+      <!-- Section 2: Momento Estrella — Pulido y Corrección bajo luces hexagonales -->
+      <section class="polish-section" id="correccion" aria-label="Momento estrella: pulido y corrección de pintura">
+        <div class="polish-copy" id="polishCopy">
+          <p class="eyebrow">01 / Momento estrella · Corrección óptica</p>
+          <h2 class="display-lg">DE MICROARAÑAZOS<br>A ESPEJO PURO</h2>
+          <p class="body-copy">Bajo las luces hexagonales del taller se ve cada defecto de la laca. El pulido por fases elimina velos y marcas de lavado hasta devolver líneas de reflejo limpias y profundas.</p>
+          <div class="polish-meter" aria-label="Progreso de corrección óptica">
+            <div class="polish-meter-head">
+              <span id="polishLabel">Laca con microarañazos</span>
+              <strong id="polishPct">0%</strong>
+            </div>
+            <div class="polish-track">
+              <div class="polish-fill" id="polishFill"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Section 3: Transición del 3D al taller real -->
+    <section class="real-bridge" id="taller" aria-label="Resultados reales en el taller de Puertollano">
+      <div class="container">
+        <div class="bridge-grid">
+          <div class="bridge-media reveal-media">
+            <figure class="photo-frame photo-tall">
+              <img src="./img/ig-02.webp" alt="Mercedes azul oscuro recién terminado bajo las luces hexagonales del taller Detailingcarhouse en Puertollano" width="1180" height="1544" loading="lazy">
+            </figure>
+          </div>
+          <div class="bridge-content reveal-text">
+            <p class="eyebrow">02 / Del estudio al taller real</p>
+            <h2 class="display-lg">ASÍ SALE UN COCHE<br>DE C. CÓRDOBA 39</h2>
+            <p class="body-copy">Sin filtros ni retoques. Las mismas luces hexagonales del taller que marcan cada imperfección al entrar son las que certifican el acabado espejo al entregarlo.</p>
+
+            <blockquote class="real-quote">
+              <p>«Un trabajo minucioso, en mi caso Julián trató mi Passat Highline con asientos de cuero Alcántara y parece sacado de fábrica. Por fuera ha quedado impoluto, con el tratamiento no se me han pegado los mosquitos en carretera.»</p>
+              <footer>
+                <strong>Sergio</strong> · Reseña verificada en Google (5,0 / 5)
+              </footer>
+            </blockquote>
+
+            <dl class="real-facts">
+              <div>
+                <dt>Valoración Google</dt>
+                <dd>5,0 / 5 (18 reseñas)</dd>
+              </div>
+              <div>
+                <dt>Ubicación</dt>
+                <dd>Puertollano, Ciudad Real</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Servicios reales con fotografías reales del taller (layout editorial asimétrico) -->
+    <section class="services-editorial" id="proceso" aria-label="Servicios y trabajos reales en Detailingcarhouse">
+      <div class="container">
+        <header class="section-head reveal-text">
+          <p class="eyebrow">03 / Proceso y acabados reales</p>
+          <h2 class="display-lg">CADA FASE EN<br>NUESTRO TALLER</h2>
+        </header>
+
+        <!-- Band 1: Lavado premium -->
+        <article class="ed-band">
+          <div class="ed-media reveal-media">
+            <figure class="photo-frame photo-4x5">
+              <img src="./img/ig-09.webp" alt="Vehículo cubierto de espuma activa en el lavado premium de Detailingcarhouse" width="1180" height="1946" loading="lazy">
+            </figure>
+          </div>
+          <div class="ed-text reveal-text">
+            <span class="ed-num">01</span>
+            <h3 class="display-md">LAVADO PREMIUM</h3>
+            <p class="body-copy">Prelavado con espuma activa, método de dos cubos, descontaminación de llantas y pasos de rueda. Limpieza segura sin generar microarañazos sobre la pintura.</p>
+          </div>
+        </article>
+
+        <!-- Band 2: Pulido y corrección (inverted) -->
+        <article class="ed-band ed-band-rev">
+          <div class="ed-media reveal-media">
+            <figure class="photo-frame photo-4x5">
+              <img src="./img/ig-05.webp" alt="Audi negro en proceso de pulido con máquina pulidora en el taller de Detailingcarhouse" width="1180" height="1548" loading="lazy">
+            </figure>
+          </div>
+          <div class="ed-text reveal-text">
+            <span class="ed-num">02</span>
+            <h3 class="display-md">PULIDO Y CORRECCIÓN</h3>
+            <p class="body-copy">Corrección de pintura con pulidora orbital y rotativa adaptada a la dureza de cada barniz. Devolvemos profundidad al color y nitidez al reflejo.</p>
+          </div>
+        </article>
+
+        <!-- Band 3: Protección cerámica (diptych) -->
+        <article class="ed-band ed-band-diptych">
+          <div class="ed-diptych reveal-media">
+            <figure class="photo-frame photo-4x5">
+              <img src="./img/ig-06.webp" alt="Mazda rojo con brillo espejo tras tratamiento en Detailingcarhouse" width="1180" height="1412" loading="lazy">
+            </figure>
+            <figure class="photo-frame photo-4x5 ed-offset-img">
+              <img src="./img/ig-11.webp" alt="Detalle trasero de Audi verde con reflejos hexagonales limpios en la carrocería" width="1180" height="1946" loading="lazy">
+            </figure>
+          </div>
+          <div class="ed-text reveal-text">
+            <span class="ed-num">03</span>
+            <h3 class="display-md">PROTECCIÓN CERÁMICA</h3>
+            <p class="body-copy">Sellado cerámico de alta hidrofobia que protege frente a suciedad de carretera, rayos UV y lavados frecuentes, manteniendo el brillo durante meses.</p>
+          </div>
+        </article>
+
+        <!-- Band 4: Limpieza interior -->
+        <article class="ed-band ed-band-rev">
+          <div class="ed-media reveal-media">
+            <figure class="photo-frame photo-square">
+              <img src="./img/ig-10.webp" alt="Interior de cuero rojo y negro limpio y acondicionado en Detailingcarhouse" width="1180" height="1298" loading="lazy">
+            </figure>
+          </div>
+          <div class="ed-text reveal-text">
+            <span class="ed-num">04</span>
+            <h3 class="display-md">LIMPIEZA INTERIOR</h3>
+            <p class="body-copy">Desinfección completa, limpieza y nutrición de cuero y Alcántara, tapicería, salpicadero y rincones con acabado mate original de fábrica, sin brillos grasos.</p>
+          </div>
+        </article>
+
+        <!-- Honest pricing placeholder (no invented prices) -->
+        <div class="pricing-note reveal-text">
+          <p class="eyebrow">Tarifas</p>
+          <p class="body-copy">Presupuesto cerrado según tamaño y estado del vehículo. <strong>[Hueco pendiente de tarifas oficiales de Julián]</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Contacto, horario y mapa -->
+    <section class="contact-section" id="contacto" aria-label="Contacto, dirección y horario">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-main reveal-text">
+            <p class="eyebrow">04 / Reserva directa</p>
+            <h2 class="display-lg">TRAE TU COCHE<br>AL TALLER</h2>
+            <p class="body-copy">Escríbenos por WhatsApp con el modelo de tu coche y qué necesitas. Te damos diagnóstico y cita sin compromiso.</p>
+            <div class="contact-actions">
+              <a class="cta-primary" href="https://wa.me/34674478367?text=Hola%20Juli%C3%A1n%2C%20quiero%20pedir%20presupuesto%20en%20Detailingcarhouse" target="_blank" rel="noopener noreferrer">
+                Escribir por WhatsApp · 674 47 83 67
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-details reveal-text">
+            <div class="detail-block">
+              <h3>Dirección</h3>
+              <p>C. Córdoba, 39<br>13500 Puertollano, Ciudad Real</p>
+              <a class="text-link" href="https://www.google.com/maps/search/?api=1&query=C.+C%C3%B3rdoba+39,+13500+Puertollano,+Ciudad+Real" target="_blank" rel="noopener noreferrer">Abrir en Google Maps</a>
+            </div>
+
+            <div class="detail-block">
+              <h3>Horario</h3>
+              <ul class="hours-list">
+                <li><span>Lunes</span><span>9:00–14:00 · 16:00–20:30</span></li>
+                <li><span>Martes a jueves</span><span>8:00–14:00 · 16:00–20:30</span></li>
+                <li><span>Viernes</span><span>8:00–14:00 · 16:00–20:00</span></li>
+                <li><span>Sábado</span><span>8:00–15:00</span></li>
+                <li><span>Domingo</span><span>Cerrado</span></li>
+              </ul>
+            </div>
+
+            <div class="detail-block">
+              <h3>Redes</h3>
+              <a class="text-link" href="https://www.instagram.com/detailingcarhouse_/" target="_blank" rel="noopener noreferrer">Instagram @detailingcarhouse_</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Detailingcarhouse · Puertollano, Ciudad Real</p>
+      <p class="model-credit">Modelo 3D de portada: «V12 Grand Coupe» de <a href="https://vinish.dev/free-3d-models/sports-cars" target="_blank" rel="noopener noreferrer">vinish.dev</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>).</p>
+    </div>
+  </footer>
+
+  <!-- Floating Booking CTA (only other element with accent color) -->
+  <a class="fab-book" id="fabBook" href="https://wa.me/34674478367?text=Hola%20Juli%C3%A1n%2C%20quiero%20pedir%20cita%20en%20Detailingcarhouse" target="_blank" rel="noopener noreferrer" aria-label="Pedir cita por WhatsApp">
+    Pedir cita
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
