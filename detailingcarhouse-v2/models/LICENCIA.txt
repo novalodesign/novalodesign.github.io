@@ -1,0 +1,6 @@
+"V12 Grand Coupe" by vinish.dev (https://vinish.dev/free-3d-models/sports-cars)
+Download: https://vinish-models.pages.dev/sports-cars/v12-grand-coupe.glb
+License: CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/
+Requires attribution if used publicly.
+
+studio.hdr: studio_small_03, Poly Haven, https://polyhaven.com/a/studio_small_03 - CC0 1.0
