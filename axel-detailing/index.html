@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>The Axel's Detailing House · Detailing de coches en Córdoba</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="description" content="The Axel's Detailing House en Córdoba: detallado interior y exterior, pulido de corrección, tratamiento cerámico y pulido de faros. Servicio móvil en Córdoba y alrededores. 5,0 en Google.">
+  <meta name="theme-color" content="#0E0B07">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <canvas id="car-canvas" aria-label="Modelo 3D interactivo de detailing"></canvas>
+  <div class="stage-vignette" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <a href="#inicio" class="brand-mark">Axel's Detailing</a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#paso-lavado">Proceso</a>
+      <a href="#tratamientos-3d">3D Interactivo</a>
+      <a href="#galeria">Trabajos</a>
+      <a href="#resenas">Reseñas</a>
+      <a href="#contacto">Cita</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap">
+        <div class="hero-copy">
+          <span class="kicker">Córdoba y alrededores · Servicio móvil desde 2009</span>
+          <h1>
+            <span class="hero-line">Tu coche,</span>
+            <span class="hero-line">mejor que</span>
+            <span class="hero-line">nuevo</span>
+          </h1>
+          <p class="hero-sub">
+            Detallado interior y exterior, pulido de corrección en varios pasos y tratamiento cerámico con Axel en Córdoba. Trabajo meticuloso explicándote cada paso.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="https://wa.me/34695418328?text=Hola%20Axel%2C%20quer%C3%ADa%20pedir%20cita%20para%20el%20coche" target="_blank" rel="noopener">
+              Pedir cita por WhatsApp
+            </a>
+            <a class="btn-secondary" href="#tratamientos-3d">Probar en 3D</a>
+          </div>
+          <div class="hero-meta">
+            <span>5,0 ★ en Google · 7 reseñas</span>
+            <span>Tel. 695 41 83 28</span>
+            <span>@axel_detailing_house</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-step" id="paso-lavado">
+      <div class="wrap">
+        <div class="story-card reveal-up">
+          <div class="step-num">Paso 01 · Lavado y secado a mano</div>
+          <h2>Hasta el más mínimo detalle</h2>
+          <p>
+            Lavado exterior minucioso con limpieza de llantas y pasos de rueda, segundo lavado exhaustivo y secado a mano para dejar la pintura lista antes de pulir o proteger.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-step align-right" id="paso-pulido">
+      <div class="wrap">
+        <div class="story-card reveal-up">
+          <div class="step-num">Paso 02 · Pulido de corrección</div>
+          <h2>Varios pasos, cero swirls</h2>
+          <p>
+            Pulido en varios pasos para eliminar swirls, hologramas, marcas de cal, resinas, pulverizados, roces y arañazos superficiales, devolviendo a la pintura un reflejo limpio.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-step" id="paso-ceramico">
+      <div class="wrap">
+        <div class="story-card reveal-up">
+          <div class="step-num">Paso 03 · Tratamiento cerámico y encerado</div>
+          <h2>Anclaje y brillo duradero</h2>
+          <p>
+            El tratamiento cerámico se realiza sobre pintura preparada con pulido previo para promover un correcto anclaje. También realizamos encerado de pintura y llantas y sellado de lunas.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="configurator-3d" id="tratamientos-3d">
+      <div class="wrap config-top">
+        <span class="kicker">Visualiza cada tratamiento en tiempo real</span>
+        <div class="section-head">
+          <h2>Elige un tratamiento</h2>
+        </div>
+        <span class="drag-hint">Arrastra el coche para girarlo 360°</span>
+      </div>
+
+      <div class="wrap">
+        <div class="config-bottom">
+          <div class="t3d-readout">
+            <span class="step-num" id="t3d-tag">02 · PULIDO DE CORRECCIÓN</span>
+            <h3 id="t3d-title">ADIÓS A SWIRLS Y MARCAS</h3>
+            <p id="t3d-desc">Pulido en varios pasos para eliminar swirls, marcas de cal, resinas, pulverizados y arañazos superficiales.</p>
+          </div>
+          <div class="t3d-controls" role="group" aria-label="Seleccionar tratamiento 3D">
+            <button type="button" class="t3d-btn" data-treatment="lavado" aria-pressed="false">Detallado exterior</button>
+            <button type="button" class="t3d-btn is-active" data-treatment="pulido" aria-pressed="true">Pulido de corrección</button>
+            <button type="button" class="t3d-btn" data-treatment="ceramico" aria-pressed="false">Tratamiento cerámico</button>
+            <button type="button" class="t3d-btn" data-treatment="interior" aria-pressed="false">Detallado completo</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="solid-section" id="galeria">
+      <div class="wrap">
+        <div class="stats-grid">
+          <div class="stat-card reveal-up">
+            <div class="stat-num" data-count="5.0" data-suffix=" ★">5,0 ★</div>
+            <div class="stat-label">Valoración media en Google</div>
+          </div>
+          <div class="stat-card reveal-up">
+            <div class="stat-num" data-count="2009" data-suffix="">2009</div>
+            <div class="stat-label">Año en que Axel empezó con el detailing</div>
+          </div>
+          <div class="stat-card reveal-up">
+            <div class="stat-num" data-count="7" data-suffix="">7</div>
+            <div class="stat-label">Reseñas reales de 5 estrellas en Córdoba</div>
+          </div>
+        </div>
+
+        <div class="section-head reveal-up">
+          <span class="kicker">Trabajos reales documentados por Axel</span>
+          <h2>Resultados sobre pintura real</h2>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gal-item wide reveal-up">
+            <img src="img/g1.webp" alt="Lexus IS 220d tras pulido de corrección por Axel" loading="lazy">
+            <figcaption>Lexus IS 220d · Pulido de corrección</figcaption>
+          </figure>
+          <figure class="gal-item wide reveal-up">
+            <img src="img/g2.webp" alt="Lamborghini Aventador trabajado por The Axel's Detailing House" loading="lazy">
+            <figcaption>Lamborghini Aventador · Detailing de alto nivel</figcaption>
+          </figure>
+          <figure class="gal-item reveal-up">
+            <img src="img/g0.webp" alt="Ford Fiesta ST de Axel" loading="lazy">
+            <figcaption>Ford Fiesta ST · Acabado exterior</figcaption>
+          </figure>
+          <figure class="gal-item reveal-up">
+            <img src="img/g3.webp" alt="Frontal del Lexus después del pulido" loading="lazy">
+            <figcaption>Frontal del Lexus tras corrección</figcaption>
+          </figure>
+          <figure class="gal-item reveal-up">
+            <img src="img/g4.webp" alt="Trasera del Lexus IS 220d" loading="lazy">
+            <figcaption>Reflejo en trasera del Lexus IS 220d</figcaption>
+          </figure>
+          <figure class="gal-item reveal-up">
+            <img src="img/g5.webp" alt="Compartimento motor limpio" loading="lazy">
+            <figcaption>Limpieza y detallado de motor</figcaption>
+          </figure>
+          <figure class="gal-item reveal-up">
+            <img src="img/g6.webp" alt="Detalle de llanta y pintura" loading="lazy">
+            <figcaption>Detalle de llanta y carrocería</figcaption>
+          </figure>
+          <figure class="gal-item reveal-up">
+            <img src="img/g7.webp" alt="Piloto y acabado de la carrocería" loading="lazy">
+            <figcaption>Piloto y acabado espejo</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="solid-section" id="servicios">
+      <div class="wrap">
+        <div class="section-head reveal-up">
+          <span class="kicker">Formación en Grado Superior en Automoción</span>
+          <h2>Servicios de detailing</h2>
+        </div>
+
+        <div class="services-grid">
+          <article class="svc-card reveal-up">
+            <span class="svc-num">01</span>
+            <h3>Detallado exterior</h3>
+            <p>Lavado al detalle y secado a mano, limpieza de llantas y pasos de rueda, cristales, y acondicionado de plásticos, gomas y neumáticos.</p>
+          </article>
+          <article class="svc-card reveal-up">
+            <span class="svc-num">02</span>
+            <h3>Detallado interior</h3>
+            <p>Limpieza de salpicadero, plásticos, techo, tapicería y moqueta, acondicionado de cuero y limpieza de cristales.</p>
+          </article>
+          <article class="svc-card reveal-up">
+            <span class="svc-num">03</span>
+            <h3>Detallado completo</h3>
+            <p>Interior y exterior juntos, con encerado de pintura y llantas y sellado de lunas para que el agua resbale.</p>
+          </article>
+          <article class="svc-card reveal-up">
+            <span class="svc-num">04</span>
+            <h3>Pulido de corrección</h3>
+            <p>Varios pasos de pulido para eliminar swirls, hologramas, marcas de cal, resinas, pulverizados, roces y arañazos superficiales.</p>
+          </article>
+          <article class="svc-card reveal-up">
+            <span class="svc-num">05</span>
+            <h3>Tratamiento cerámico</h3>
+            <p>Protección cerámica con pulido previo para promover un correcto anclaje y proteger la pintura a largo plazo.</p>
+          </article>
+          <article class="svc-card reveal-up">
+            <span class="svc-num">06</span>
+            <h3>Pulido de faros</h3>
+            <p>Recuperación de la transparencia de los faros para mejorar tanto la estética como la visibilidad nocturna.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="solid-section" id="resenas">
+      <div class="wrap">
+        <div class="section-head reveal-up">
+          <span class="kicker">5,0 ★ en Google · 7 reseñas reales</span>
+          <h2>Lo que cuentan sus clientes</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal-up">
+            <div>
+              <div class="review-stars">★★★★★</div>
+              <blockquote>«Axel es un gran amante de los coches y lo demuestra con su buen trabajo meticuloso y delicado. Muy buen profesional y mejor persona. Lo recomiendo 100%, me dejó el coche mejor que nuevo explicándome y enseñándome todo el proceso.»</blockquote>
+            </div>
+            <div>
+              <div class="review-author">AlDeSeDS3</div>
+              <div class="review-meta">Reseña en Google</div>
+            </div>
+          </article>
+
+          <article class="review-card reveal-up">
+            <div>
+              <div class="review-stars">★★★★★</div>
+              <blockquote>«Axel es una gran persona, y un gran profesional. Fue un placer dejarle mi querido coche y el trabajo que hizo fue impecable.»</blockquote>
+            </div>
+            <div>
+              <div class="review-author">Gaudy Himbers</div>
+              <div class="review-meta">Reseña en Google</div>
+            </div>
+          </article>
+
+          <article class="review-card reveal-up">
+            <div>
+              <div class="review-stars">★★★★★</div>
+              <blockquote>«Trato excelente y un gran profesional, el coche quedó PERFECTO.»</blockquote>
+            </div>
+            <div>
+              <div class="review-author">Víctor García</div>
+              <div class="review-meta">Reseña en Google</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="solid-section" id="contacto">
+      <div class="wrap">
+        <div class="section-head reveal-up">
+          <span class="kicker">Cita previa con José Antonio (Axel)</span>
+          <h2>Cita y zona de servicio</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-box reveal-up">
+            <h3 style="margin:0 0 12px;font-family:var(--font-display);font-size:32px;text-transform:uppercase;color:var(--ink-strong);">The Axel's Detailing House</h3>
+            <p style="margin:0 0 18px;">C. José María Pemán, 22 · Poniente Sur, 14004 Córdoba</p>
+            <p style="margin:0 0 24px;">Teléfono y WhatsApp: <strong style="color:var(--ink-strong);">695 41 83 28</strong> · Instagram: <strong style="color:var(--ink-strong);">@axel_detailing_house</strong></p>
+            <div class="hero-actions">
+              <a class="btn-primary" href="https://wa.me/34695418328?text=Hola%20Axel%2C%20quer%C3%ADa%20pedir%20cita%20para%20el%20coche" target="_blank" rel="noopener">
+                Pedir cita por WhatsApp
+              </a>
+              <a class="btn-secondary" href="tel:+34695418328">Llamar 695 41 83 28</a>
+              <a class="btn-secondary" href="https://www.google.com/maps/search/?api=1&query=The%20Axel%27s%20Detailing%20House%20C.%20Jos%C3%A9%20Mar%C3%ADa%20Pem%C3%A1n%2022%20C%C3%B3rdoba" target="_blank" rel="noopener">Ver en Maps</a>
+            </div>
+          </div>
+
+          <div class="contact-box reveal-up">
+            <table class="hours-table" aria-label="Información de cita y servicio">
+              <tr><td>Atención</td><td>Cita previa por WhatsApp o teléfono</td></tr>
+              <tr><td>Cobertura</td><td>Servicio móvil en Córdoba y alrededores</td></tr>
+              <tr><td>Dirección</td><td>C. José María Pemán, 22 · 14004 Córdoba</td></tr>
+              <tr><td>Experiencia</td><td>Desde 2009 · Automoción</td></tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>The Axel's Detailing House · Poniente Sur, 14004 Córdoba</span>
+      <span>Tel. 695 41 83 28 · @axel_detailing_house</span>
+    </div>
+  </footer>
+
+  <a class="floating-cta" href="https://wa.me/34695418328?text=Hola%20Axel%2C%20quer%C3%ADa%20pedir%20cita%20para%20el%20coche" target="_blank" rel="noopener" aria-label="Pedir cita por WhatsApp">
+    Pedir cita · WhatsApp
+  </a>
+
+  <script>
+    window.__SITE_3D__ = {
+      bgHex: 0x0E0B07,
+      paintTint: 0x3A414C,
+      paintHex: 0x333B4A,
+      caliperHex: 0xD98A1A,
+      lightHex: 0xF0E6D2,
+      warmHex: 0xFFD080
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
