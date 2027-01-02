@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Tu Hostal — Alojamiento en el Centro histórico</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://novalodesign.es/ejemplo-hostal/">
+  <meta name="description" content="Tu Hostal, un trocito de tu hogar en el Centro histórico. Habitaciones con baño privado, aire acondicionado y contacto por WhatsApp.">
+  <meta name="theme-color" content="#1D1916">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%231D1916%27/%3E%3Ctext x=%2732%27 y=%2744%27 text-anchor=%27middle%27 font-family=%27Georgia,serif%27 font-size=%2736%27 fill=%27%23C58B3E%27%3ET%3C/text%3E%3C/svg%3E">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Tu Hostal — Centro histórico">
+  <meta property="og:description" content="Habitaciones cuidadas en el Centro histórico, cerca de tiendas, restaurantes y zonas de paseo. Consulta disponibilidad directamente.">
+  <meta property="og:image" content="./assets/img/01.jpg">
+
+  <!-- Local Self-Hosted Fonts & Styles (Zero CDN dependency) -->
+  <link rel="stylesheet" href="./assets/fonts/fonts.css?v=20270102anon">
+  <link rel="stylesheet" href="./assets/css/styles.css?v=20270102anon">
+
+  <!-- Structured Data: LodgingBusiness (example data) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "Tu Hostal",
+  "description": "Alojamiento de ejemplo en el Centro histórico. Un trocito de tu hogar.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Centro histórico",
+    "addressCountry": "ES"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "07:00",
+      "closes": "00:30"
+    }
+  ],
+  "image": [
+    "./assets/img/01.jpg",
+    "./assets/img/03.jpg",
+    "./assets/img/04.jpg",
+    "./assets/img/05.jpg",
+    "./assets/img/08.jpg"
+  ],
+  "url": "https://novalodesign.es/ejemplo-hostal/"
+}
+  </script>
+</head>
+<body>
+
+  <!-- ======================================================================
+       HEADER / EDITORIAL NAVIGATION
+       ====================================================================== -->
+  <header class="site-header" id="site-header">
+    <a href="#recorrido" class="brand-mark" aria-label="Tu Hostal — Inicio">
+      <span class="brand-mark__name">Tu Hostal</span>
+      <span class="brand-mark__sub">Centro histórico</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Navegación principal">
+      <a href="#recorrido">Recorrido</a>
+      <a href="#estancias">Estancias</a>
+      <a href="#equipamiento">Servicios</a>
+      <a href="#entorno">Entorno</a>
+      <a href="#informacion">Información</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#reservar" class="btn btn--light header-cta" data-magnetic>
+        <span>Consultar disponibilidad</span>
+      </a>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Menú de navegación">
+    <button type="button" class="mobile-drawer__backdrop" id="mobile-drawer-backdrop" aria-label="Cerrar menú" tabindex="-1"></button>
+    <div class="mobile-drawer__panel" id="mobile-drawer-panel">
+      <div class="mobile-drawer__top">
+        <span class="brand-mark__name">Tu Hostal</span>
+        <button type="button" class="menu-toggle" id="menu-close" aria-label="Cerrar menú">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+        </button>
+      </div>
+      <nav class="mobile-drawer__nav" aria-label="Menú móvil">
+        <a href="#recorrido">Recorrido</a>
+        <a href="#estancias">Estancias</a>
+        <a href="#equipamiento">Servicios</a>
+        <a href="#entorno">Entorno</a>
+        <a href="#informacion">Información</a>
+        <a href="#reservar">Consultar disponibilidad</a>
+      </nav>
+      <div class="mobile-drawer__footer">
+        <a href="https://wa.me/34644629853" target="_blank" rel="noopener noreferrer" class="btn btn--albero">WhatsApp</a>
+        <a href="https://wa.me/34644629853" class="btn btn--outline-light">Contactar por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       1. HERO 3D WALK-IN + PINNED CINEMATIC INTERIOR WALKTHROUGH (#recorrido)
+       ====================================================================== -->
+  <main>
+    <section class="walkthrough-wrap" id="recorrido" aria-label="Portada 3D y visita virtual en 360 grados de Tu Hostal">
+      <div class="walkthrough-stage" id="walkthrough-stage">
+
+        <!-- Layer 1: Full-screen Interactive 360° 3D Room (lazy-loaded on idle / Entrar) -->
+        <div class="room-layer" id="room-layer" aria-hidden="true">
+          <canvas id="room-canvas" aria-label="Habitación en 3D interactiva — desliza para mirar alrededor"></canvas>
+
+          <!-- Projected 3D Hotspots -->
+          <div class="room-hotspots" id="room-hotspots" aria-label="Puntos de interés de la habitación"></div>
+
+          <!-- Top Architectural HUD -->
+          <div class="room-hud-top">
+            <button type="button" class="room-btn room-btn--exit" id="room-exit-btn" aria-label="Salir a la fachada">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Salir</span>
+            </button>
+            <button type="button" class="room-btn room-btn--bath" id="room-bath-btn" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M7 12V7a3 3 0 0 1 6 0v1m-8 4v3a4 4 0 0 0 4 4h6a4 4 0 0 0 4-4v-3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span id="room-bath-label">Ver el baño</span>
+            </button>
+            <button type="button" class="room-btn room-btn--maqueta" id="room-maqueta-btn" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 8l9 5 9-5-9-5ZM3 8v9l9 5 9-5V8M12 13v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              <span id="room-maqueta-label">Vista maqueta</span>
+            </button>
+          </div>
+
+          <!-- Compact Editorial Hotspot Info Card -->
+          <div class="room-info-card" id="room-info-card" aria-hidden="true">
+            <div class="room-info-card__head">
+              <strong id="room-info-title"></strong>
+              <button type="button" class="room-info-card__close" id="room-info-close" aria-label="Cerrar detalle">×</button>
+            </div>
+            <p id="room-info-desc"></p>
+          </div>
+
+          <!-- Bottom Drag Hint (fades out on first drag) -->
+          <div class="room-hint" id="room-hint" aria-live="polite">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12h10M7 12l3-3m-3 3 3 3m7-3-3-3m3 3-3 3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Desliza para mirar alrededor</span>
+          </div>
+
+          <!-- Loading indicator while room textures prepare -->
+          <div class="room-loading" id="room-loading" aria-hidden="true">
+            <span>Abriendo habitación 3D…</span>
+          </div>
+        </div>
+
+        <!-- Layer 2: Three.js 3D classic Architectural Portada -->
+        <div class="door-canvas-layer" id="door-canvas-layer" aria-hidden="true">
+          <canvas id="door-canvas"></canvas>
+        </div>
+
+        <!-- Layer 3: Opening Hero Editorial Headline + Entrar CTA -->
+        <div class="hero-intro-overlay" id="hero-intro-overlay">
+          <div class="hero-intro-content">
+            <div class="hero-location-pill">
+              <span class="dot"></span>
+              <span>Centro histórico</span>
+            </div>
+            <h1 class="hero-title">Un trocito de tu hogar en el <em>Centro histórico</em></h1>
+            <p class="hero-lead">Centro histórico. Pulsa la puerta para entrar y recorrer la habitación en 3D.</p>
+            <div class="hero-ctas">
+              <a href="#reservar" class="btn btn--outline-light" data-magnetic>Consultar disponibilidad</a>
+              <a href="#recorrido-fotos" class="btn btn--ghost-light" data-magnetic>Ver fotos reales</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Door-anchored entry label: sits beside the 3D glass entrance -->
+        <button type="button" class="door-enter" id="hero-enter-btn" aria-label="Entrar aquí en la habitación en 3D">
+          <svg class="door-enter__icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M14 3H6.5A1.5 1.5 0 0 0 5 4.5V21h15M5 21l10-2V4.5L14 3M5 21h15M11.5 12h.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="door-enter__label">Entrar aquí</span>
+        </button>
+
+        <!-- Warm-light veil: blends the 3D doorway smoothly into the 3D room -->
+        <div class="tour-warm" id="tour-warm" aria-hidden="true"></div>
+        <p class="tour-sr" id="tour-live" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <div class="azulejo-divider" aria-hidden="true"></div>
+
+    <!-- ======================================================================
+         1B. REAL-PHOTO MANUAL INTERIOR TOUR (Swipeable, Zero Autoplay)
+         ====================================================================== -->
+    <section class="section section--stone photo-tour-section" id="recorrido-fotos" aria-label="Recorrido fotográfico real por las habitaciones">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">Fotografías reales del alojamiento</span>
+            <h2 class="display-title">Cada estancia, <em>al detalle</em></h2>
+          </div>
+          <div class="photo-tour__nav-desktop">
+            <button type="button" class="photo-tour__arrow" id="pt-prev" aria-label="Foto anterior">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <span class="photo-tour__counter" id="pt-counter">01 / 06</span>
+            <button type="button" class="photo-tour__arrow" id="pt-next" aria-label="Foto siguiente">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="photo-tour" id="photo-tour" data-reveal>
+          <div class="photo-tour__viewport" id="pt-viewport">
+            <article class="photo-tour__slide is-active" data-pt-slide="0">
+              <div class="photo-tour__media">
+                <img src="./assets/img/03.jpg" srcset="./assets/img/03-780.webp 780w, ./assets/img/03-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 62vw" alt="Entrada por la puerta de madera número 8 hacia la habitación luminosa" loading="lazy" decoding="async">
+              </div>
+              <div class="photo-tour__body">
+                <span class="photo-tour__num">01 / 06 · Acceso</span>
+                <h3>Umbral de madera y bienvenida</h3>
+                <p>Cada estancia conserva el carácter de la casa clásica: puertas de madera tallada numeradas, escritorio con lámpara cálida, espejo de pared y ventana exterior con reja de forja.</p>
+                <div class="callout-card__tags">
+                  <span class="callout-card__tag">Puerta de madera nº 8</span>
+                  <span class="callout-card__tag">Escritorio y TV</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="photo-tour__slide" data-pt-slide="1">
+              <div class="photo-tour__media">
+                <img src="./assets/img/04.jpg" srcset="./assets/img/04-780.webp 780w, ./assets/img/04-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 62vw" alt="Habitación doble con dos ventanas con reja de forja, escritorio y ventilador de techo" loading="lazy" decoding="async">
+              </div>
+              <div class="photo-tour__body">
+                <span class="photo-tour__num">02 / 06 · Luz natural</span>
+                <h3>Luz natural y frescor en el centro</h3>
+                <p>Doble ventanal con persianas y cortinas claras para regular la luz natural a tu gusto, junto con ventilador de techo, televisión en pared y zona de trabajo.</p>
+                <div class="callout-card__tags">
+                  <span class="callout-card__tag">Doble ventanal</span>
+                  <span class="callout-card__tag">Ventilador de techo</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="photo-tour__slide" data-pt-slide="2">
+              <div class="photo-tour__media">
+                <img src="./assets/img/01.jpg" srcset="./assets/img/01-780.webp 780w, ./assets/img/01-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 62vw" alt="Dormitorio principal con cama doble, cabecero de madera oscura y baño abierto" loading="lazy" decoding="async">
+              </div>
+              <div class="photo-tour__body">
+                <span class="photo-tour__num">03 / 06 · Dormitorio</span>
+                <h3>Descanso cuidado al detalle</h3>
+                <p>Cama doble con cabecero de madera, mesitas a ambos lados, banqueta auxiliar a los pies y pintura de unos jardines presidiendo el dormitorio.</p>
+                <div class="callout-card__tags">
+                  <span class="callout-card__tag">Cama doble</span>
+                  <span class="callout-card__tag">Suelo efecto madera</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="photo-tour__slide" data-pt-slide="3">
+              <div class="photo-tour__media">
+                <img src="./assets/img/08.jpg" srcset="./assets/img/08-780.webp 780w, ./assets/img/08-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 62vw" alt="Baño con mampara de cristal, ducha negra y espejo retroiluminado" loading="lazy" decoding="async">
+              </div>
+              <div class="photo-tour__body">
+                <span class="photo-tour__num">04 / 06 · Baño privado</span>
+                <h3>Baño privado con mampara de cristal</h3>
+                <p>Cerramiento acristalado, revestimiento cerámico claro, espejo retroiluminado y ducha negra con rociador superior y mango de mano.</p>
+                <div class="callout-card__tags">
+                  <span class="callout-card__tag">Ducha negra</span>
+                  <span class="callout-card__tag">Espejo retroiluminado</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="photo-tour__slide" data-pt-slide="4">
+              <div class="photo-tour__media">
+                <img src="./assets/img/05.jpg" srcset="./assets/img/05-780.webp 780w, ./assets/img/05-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 62vw" alt="Habitación con dos camas individuales con cabeceros de hierro forjado negro" loading="lazy" decoding="async">
+              </div>
+              <div class="photo-tour__body">
+                <span class="photo-tour__num">05 / 06 · Habitación forja</span>
+                <h3>Habitación doble con cabeceros de forja</h3>
+                <p>Opción con dos camas individuales vestidas en tonos arena, cabeceros clásicos de hierro forjado negro, mesita central con luz cálida y espejo ovalado panorámico.</p>
+                <div class="callout-card__tags">
+                  <span class="callout-card__tag">Dos camas individuales</span>
+                  <span class="callout-card__tag">Forja clásica</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="photo-tour__slide" data-pt-slide="5">
+              <div class="photo-tour__media">
+                <img src="./assets/img/07.jpg" srcset="./assets/img/07-780.webp 780w, ./assets/img/07-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 62vw" alt="Detalle de la habitación con aire acondicionado, cerramiento acristalado del baño y puerta de madera" loading="lazy" decoding="async">
+              </div>
+              <div class="photo-tour__body">
+                <span class="photo-tour__num">06 / 06 · Confort</span>
+                <h3>Aire acondicionado y baño acristalado</h3>
+                <p>Aire acondicionado instalado sobre el acceso, puertas correderas de vidrio traslúcido en el baño y puerta de madera de la habitación.</p>
+                <div class="callout-card__tags">
+                  <span class="callout-card__tag">Aire acondicionado</span>
+                  <span class="callout-card__tag">Horario 7:00 – 0:30</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="photo-tour__dots" id="pt-dots" role="tablist" aria-label="Seleccionar estancia">
+            <button type="button" class="photo-tour__dot is-active" data-pt-go="0" role="tab" aria-selected="true">01 Acceso</button>
+            <button type="button" class="photo-tour__dot" data-pt-go="1" role="tab" aria-selected="false">02 Ventanas</button>
+            <button type="button" class="photo-tour__dot" data-pt-go="2" role="tab" aria-selected="false">03 Dormitorio</button>
+            <button type="button" class="photo-tour__dot" data-pt-go="3" role="tab" aria-selected="false">04 Baño</button>
+            <button type="button" class="photo-tour__dot" data-pt-go="4" role="tab" aria-selected="false">05 Forja</button>
+            <button type="button" class="photo-tour__dot" data-pt-go="5" role="tab" aria-selected="false">06 Confort</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- ======================================================================
+         2. EDITORIAL MANIFESTO (Cal)
+         ====================================================================== -->
+    <section class="section section--cal grain-surface">
+      <div class="container">
+        <div class="manifesto-grid" data-reveal>
+          <div>
+            <span class="eyebrow">Hospitalidad en el Centro histórico</span>
+            <h2 class="display-title manifesto-heading">Una casa cuidada para vivir <em>la ciudad caminando</em></h2>
+          </div>
+          <div>
+            <p class="manifesto-copy">En pleno Centro histórico, a unos pasos de tiendas, restaurantes y zonas de paseo, Tu Hostal tiene habitaciones con baño privado acristalado, aire acondicionado y ventilador de techo, y se puede contactar por teléfono o WhatsApp.</p>
+            <div class="manifesto-facts">
+              <div>
+                <div class="fact-item__val">Central</div>
+                <div class="fact-item__lbl">Todo a pie</div>
+              </div>
+              <div>
+                <div class="fact-item__val">7:00 – 0:30</div>
+                <div class="fact-item__lbl">Abierto todos los días</div>
+              </div>
+              <div>
+                <div class="fact-item__val">Directo</div>
+                <div class="fact-item__lbl">WhatsApp y teléfono</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. ESTANCIAS Y GALERÍA REAL CON LIGHTBOX (#estancias)
+         ====================================================================== -->
+    <section class="section section--piedra grain-surface" id="estancias">
+      <div class="container">
+        <div class="section-header section-header--split" data-reveal>
+          <div>
+            <span class="eyebrow">Nuestras Estancias</span>
+            <h2 class="display-title section-title">Fotografías reales de <em>cada espacio</em></h2>
+          </div>
+          <p class="section-sub">Sin filtros artificiales ni imágenes de archivo: lo que ves aquí es exactamente lo que encuentras al abrir la puerta.</p>
+        </div>
+
+        <!-- Two Editorial Room Cards -->
+        <div class="rooms-editorial">
+          <article class="room-card" data-reveal>
+            <div class="room-card__media" data-lightbox-src="./assets/img/01.jpg" data-lightbox-caption="Habitación doble con cama de matrimonio y baño privado">
+              <img src="./assets/img/01.jpg" alt="Habitación Doble en Tu Hostal" loading="lazy" srcset="./assets/img/01-780.webp 780w, ./assets/img/01-1200.webp 1200w" sizes="(max-width: 899px) 92vw, 46vw" decoding="async">
+              <span class="room-card__badge">Cama Doble · Baño Privado</span>
+            </div>
+            <div class="room-card__body">
+              <h3 class="room-card__title">Habitación Doble</h3>
+              <p class="room-card__desc">Pensada para parejas o estancias cómodas en el centro. Cuenta con cama doble con cabecero de madera, baño privado acristalado con ducha negra y espejo retroiluminado, aire acondicionado, ventilador de techo, escritorio y televisión.</p>
+              <div class="room-card__specs">
+                <span class="spec-pill">Cama de matrimonio</span>
+                <span class="spec-pill">Baño privado</span>
+                <span class="spec-pill">Aire acondicionado</span>
+                <span class="spec-pill">TV y escritorio</span>
+              </div>
+              <div class="room-card__foot">
+                <span style="font-size:0.8rem;color:var(--tinta-muted);">Consulta fechas sin compromiso</span>
+                <a href="#reservar" class="room-card__cta" data-select-room="Habitación Doble (cama de matrimonio)">Consultar esta estancia →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="room-card" data-reveal>
+            <div class="room-card__media" data-lightbox-src="./assets/img/05.jpg" data-lightbox-caption="Habitación con dos camas individuales y cabeceros de hierro forjado">
+              <img src="./assets/img/05.jpg" alt="Habitación Dos Camas con cabeceros de forja" loading="lazy" srcset="./assets/img/05-780.webp 780w, ./assets/img/05-1200.webp 1200w" sizes="(max-width: 899px) 92vw, 46vw" decoding="async">
+              <span class="room-card__badge">Dos Camas · Forja clásica</span>
+            </div>
+            <div class="room-card__body">
+              <h3 class="room-card__title">Habitación Dos Camas</h3>
+              <p class="room-card__desc">Ideal para amigos o familia que recorren la ciudad juntos. Dispone de dos camas individuales con cabeceros de hierro forjado negro, mesita central con iluminación suave, espejo ovalado y toallas sobre las camas.</p>
+              <div class="room-card__specs">
+                <span class="spec-pill">2 camas individuales</span>
+                <span class="spec-pill">Cabeceros de forja</span>
+                <span class="spec-pill">Toallas sobre la cama</span>
+              </div>
+              <div class="room-card__foot">
+                <span style="font-size:0.8rem;color:var(--tinta-muted);">Contacto por WhatsApp</span>
+                <a href="#reservar" class="room-card__cta" data-select-room="Habitación Dos Camas (individuales)">Consultar esta estancia →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Bento Photo Gallery (All Real Photos + Lightbox) -->
+        <div class="gallery-header" data-reveal>
+          <h3>Galería completa del alojamiento</h3>
+          <span>Pulsa en cualquier fotografía para ampliar</span>
+        </div>
+        <p class="gallery-hint-mobile" aria-hidden="true">Desliza para ver más fotos</p>
+
+        <div class="bento-gallery" data-reveal>
+          <button type="button" class="gallery-tile gallery-tile--wide" data-lightbox-src="./assets/img/03.jpg" data-lightbox-caption="Puerta de madera tallada n.º 8 y vista interior hacia el escritorio y ventana">
+            <img src="./assets/img/03.jpg" alt="Puerta número 8 y escritorio" loading="lazy" srcset="./assets/img/03-780.webp 780w, ./assets/img/03-1200.webp 1200w" sizes="(max-width: 899px) 92vw, 46vw" decoding="async">
+            <span class="gallery-tile__cap"><span>Acceso · Puerta n.º 8</span><span>Ampliar ↗</span></span>
+          </button>
+
+          <button type="button" class="gallery-tile gallery-tile--tall" data-lightbox-src="./assets/img/02.jpg" data-lightbox-caption="Escalera interior de la casa y acceso a las plantas de habitaciones">
+            <img src="./assets/img/02.jpg" alt="Escalera interior de Tu Hostal" loading="lazy" srcset="./assets/img/02-780.webp 780w, ./assets/img/02-1200.webp 1200w" sizes="(max-width: 899px) 92vw, 46vw" decoding="async">
+            <span class="gallery-tile__cap"><span>Escalera interior</span><span>Ampliar ↗</span></span>
+          </button>
+
+          <button type="button" class="gallery-tile" data-lightbox-src="./assets/img/08.jpg" data-lightbox-caption="Baño privado con mampara de cristal y ducha negra">
+            <img src="./assets/img/08.jpg" alt="Ducha negra en el baño privado" loading="lazy" srcset="./assets/img/08-780.webp 780w, ./assets/img/08-1200.webp 1200w" sizes="(max-width: 899px) 92vw, 46vw" decoding="async">
+            <span class="gallery-tile__cap"><span>Ducha negra</span><span>Ampliar ↗</span></span>
+          </button>
+
+          <button type="button" class="gallery-tile" data-lightbox-src="./assets/img/04.jpg" data-lightbox-caption="Dos ventanas exteriores con reja, cortinas claras y ventilador de techo">
+            <img src="./assets/img/04.jpg" alt="Ventanas y ventilador de techo" loading="lazy" srcset="./assets/img/04-780.webp 780w, ./assets/img/04-1200.webp 1200w" sizes="(max-width: 899px) 92vw, 46vw" decoding="async">
+            <span class="gallery-tile__cap"><span>Ventanas y luz</span><span>Ampliar ↗</span></span>
+          </button>
+
+          <button type="button" class="gallery-tile gallery-tile--wide" data-lightbox-src="./assets/img/07.jpg" data-lightbox-caption="Dormitorio con aire acondicionado, cerramiento acristalado del baño y puerta de madera">
+            <img src="./assets/img/07.jpg" alt="Climatización y cerramiento acristalado" loading="lazy" srcset="./assets/img/07-780.webp 780w, ./assets/img/07-1200.webp 1200w" sizes="(max-width: 899px) 92vw, 46vw" decoding="async">
+            <span class="gallery-tile__cap"><span>Climatización y baño acristalado</span><span>Ampliar ↗</span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. EQUIPAMIENTO REAL (Madera de Zaguán — dark warm section)
+         ====================================================================== -->
+    <section class="section section--madera" id="equipamiento">
+      <div class="container">
+        <div class="section-header section-header--split" data-reveal>
+          <div>
+            <span class="eyebrow">Lo que incluye tu estancia</span>
+            <h2 class="display-title section-title">Comodidad real en <em>cada detalle</em></h2>
+          </div>
+          <p class="section-sub">Equipamiento verificado en nuestras instalaciones para que descanses bien después de recorrer la ciudad.</p>
+        </div>
+
+        <div class="amenities-grid">
+          <div class="amenity-card" data-reveal>
+            <div class="amenity-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 12h16M7 12V7a5 5 0 0 1 10 0v5M8 16v2M12 16v3M16 16v2"/></svg>
+            </div>
+            <h3 class="amenity-card__title">Baño privado</h3>
+            <p class="amenity-card__text">Baño privado con mampara de cristal, ducha negra y espejo retroiluminado.</p>
+          </div>
+
+          <div class="amenity-card" data-reveal>
+            <div class="amenity-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="8" rx="2"/><path d="M7 17c0 1.5 1 2 1 3M12 17c0 1.5 1 2 1 3M17 17c0 1.5 1 2 1 3"/></svg>
+            </div>
+            <h3 class="amenity-card__title">Climatización</h3>
+            <p class="amenity-card__text">Aire acondicionado y ventilador de techo, visibles en las fotografías de las habitaciones.</p>
+          </div>
+
+          <div class="amenity-card" data-reveal>
+            <div class="amenity-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3 class="amenity-card__title">TV y escritorio</h3>
+            <p class="amenity-card__text">Televisión de pantalla plana en pared, escritorio con lámpara de mesa y enchufes junto a la cama.</p>
+          </div>
+
+          <div class="amenity-card" data-reveal>
+            <div class="amenity-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </div>
+            <h3 class="amenity-card__title">Horario 7:00 – 0:30</h3>
+            <p class="amenity-card__text">Atención todos los días de lunes a domingo y trato directo por WhatsApp.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. LA CIUDAD A TUS PIES (#entorno) — Wikimedia Commons credited + Map
+         ====================================================================== -->
+    <section class="section section--cal grain-surface" id="entorno">
+      <div class="container">
+        <div class="section-header section-header--split" data-reveal>
+          <div>
+            <span class="eyebrow">Ubicación privilegiada</span>
+            <h2 class="display-title section-title">La ciudad <em>a tus pies</em></h2>
+          </div>
+          <p class="section-sub">En el Centro histórico, cerca de todo lo que necesitas durante tu estancia.</p>
+        </div>
+
+        <div class="entorno-layout">
+          <div class="landmarks-grid">
+            <article class="landmark-card" data-reveal>
+              <div class="landmark-card__img">
+                <img src="./assets/img/05.jpg" alt="Habitación con dos camas individuales" loading="lazy" srcset="./assets/img/05-780.webp 780w, ./assets/img/05-1200.webp 1200w" sizes="(max-width: 899px) 92vw, 46vw" decoding="async">
+              </div>
+              <div class="landmark-card__body">
+                <h3 class="landmark-card__name">Descanso para todos</h3>
+                <p class="landmark-card__note">Habitaciones cómodas para recuperar fuerzas después de pasear por la ciudad.</p>
+                <p class="landmark-card__credit">Fotografía del alojamiento</p>
+              </div>
+            </article>
+
+            <article class="landmark-card" data-reveal>
+              <div class="landmark-card__img">
+                <img src="./assets/img/04.jpg" alt="Habitación luminosa con dos ventanas" loading="lazy" srcset="./assets/img/04-780.webp 780w, ./assets/img/04-1200.webp 1200w" sizes="(max-width: 899px) 92vw, 46vw" decoding="async">
+              </div>
+              <div class="landmark-card__body">
+                <h3 class="landmark-card__name">Luz y tranquilidad</h3>
+                <p class="landmark-card__note">Espacios luminosos para empezar el día con calma antes de salir a descubrir el entorno.</p>
+                <p class="landmark-card__credit">Fotografía del alojamiento</p>
+              </div>
+            </article>
+
+            <article class="landmark-card" data-reveal>
+              <div class="landmark-card__img">
+                <img src="./assets/img/03.jpg" alt="Dormitorio con escritorio y ventana" loading="lazy" srcset="./assets/img/03-780.webp 780w, ./assets/img/03-1200.webp 1200w" sizes="(max-width: 899px) 92vw, 46vw" decoding="async">
+              </div>
+              <div class="landmark-card__body">
+                <h3 class="landmark-card__name">Cultura a tu alcance</h3>
+                <p class="landmark-card__note">Aquí puedes destacar los museos, monumentos y rincones culturales cercanos a tu alojamiento.</p>
+                <p class="landmark-card__credit">Fotografía del alojamiento</p>
+              </div>
+            </article>
+
+            <article class="landmark-card" data-reveal>
+              <div class="landmark-card__img">
+                <img src="./assets/img/01.jpg" alt="Dormitorio con cama doble" loading="lazy" srcset="./assets/img/01-780.webp 780w, ./assets/img/01-1200.webp 1200w" sizes="(max-width: 899px) 92vw, 46vw" decoding="async">
+              </div>
+              <div class="landmark-card__body">
+                <h3 class="landmark-card__name">Paseos y planes</h3>
+                <p class="landmark-card__note">Aquí puedes recomendar parques, tiendas y restaurantes para disfrutar de la ciudad.</p>
+                <p class="landmark-card__credit">Fotografía del alojamiento</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="map-panel" data-reveal>
+            <div class="map-frame" role="img" aria-label="Mapa ilustrativo del Centro histórico" style="display:flex;flex-direction:column;align-items:center;justify-content:center;background-color:#e9dfcd;background-image:linear-gradient(30deg,transparent 46%,#f7f0e3 46%,#f7f0e3 52%,transparent 52%),linear-gradient(120deg,transparent 46%,#f7f0e3 46%,#f7f0e3 52%,transparent 52%);background-size:180px 180px;color:#1D1916;text-align:center;">
+              <svg width="56" height="72" viewBox="0 0 56 72" aria-hidden="true"><path d="M28 2C13.6 2 3 12.8 3 26.8 3 45 28 70 28 70s25-25 25-43.2C53 12.8 42.4 2 28 2z" fill="#9A2F4C"/><circle cx="28" cy="27" r="9" fill="#f7f0e3"/></svg>
+              <strong style="font-family:Georgia,serif;font-size:2rem;background:#e9dfcd;padding:8px 16px;border-radius:8px;margin-top:10px;">Centro histórico</strong>
+              <span style="background:#e9dfcd;padding:4px 12px;border-radius:8px;margin-top:6px;">Aquí irá el mapa de tu alojamiento</span>
+            </div>
+            <div class="map-panel__info">
+              <div class="map-panel__addr">
+                <strong>Calle de ejemplo, 1</strong>
+                <span>Centro histórico</span>
+              </div>
+              <a href="#informacion" class="btn btn--dark">Ver la ubicación ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. TRANSPARENCIA Y TRATO DIRECTO (Azulejo Deep)
+         ====================================================================== -->
+    <section class="section section--azulejo">
+      <div class="container">
+        <div class="trust-grid" data-reveal>
+          <div>
+            <span class="eyebrow">Trato cercano y transparente</span>
+            <h2 class="display-title section-title" style="margin-top:12px;">Reserva por WhatsApp <em>o por teléfono</em></h2>
+            <p class="section-sub" style="margin-top:16px;max-width:540px;">Reseñas de tus clientes aquí. Este espacio mostrará las opiniones reales de los huéspedes.</p>
+            <div class="trust-actions">
+              <a href="#entorno" class="btn btn--light">Ver la ubicación ↗</a>
+              <a href="https://wa.me/34644629853" target="_blank" rel="noopener noreferrer" class="btn btn--outline-light">Escribir por WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="trust-card">
+            <div class="trust-card__poster">
+              <button type="button" class="trust-card__thumb" data-lightbox-src="./assets/img/02.jpg" data-lightbox-caption="Escalera interior del hostal">
+                <img src="./assets/img/02.jpg" alt="Escalera interior del hostal" loading="lazy" srcset="./assets/img/02-780.webp 780w, ./assets/img/02-1200.webp 1200w" sizes="(max-width: 899px) 92vw, 46vw" decoding="async">
+              </button>
+              <div class="trust-card__meta">
+                <h3>Información directa</h3>
+                <p>Abierto de lunes a domingo, de 7:00 a 0:30. Escríbenos por <strong>WhatsApp</strong> para resolver cualquier duda sobre tu llegada o estancia.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         7. SOLICITA TU ESTANCIA EN 3 PASOS (#reservar)
+         ====================================================================== -->
+    <section class="section section--piedra grain-surface" id="reservar">
+      <div class="container">
+        <div class="booking-grid">
+          <div data-reveal>
+            <span class="eyebrow">Solicitud directa</span>
+            <h2 class="display-title section-title" style="margin-top:12px;">Consulta tu estancia en <em>3 pasos</em></h2>
+            <p class="section-sub" style="margin-top:14px;">Prepara tu mensaje en un momento y te respondemos directamente por WhatsApp para confirmar disponibilidad.</p>
+
+            <ol class="booking-steps-list">
+              <li><span class="step-n">01</span><span>Elige el tipo de estancia que mejor se adapta a tu viaje.</span></li>
+              <li><span class="step-n">02</span><span>Indica las fechas orientativas y cuántas personas venís.</span></li>
+              <li><span class="step-n">03</span><span>Envía la consulta directa por <strong>WhatsApp</strong>.</span></li>
+            </ol>
+
+            <div class="booking-direct-contact">
+              <a href="https://wa.me/34644629853" class="btn btn--outline-dark">Contactar</a>
+              <a href="https://wa.me/34644629853" target="_blank" rel="noopener noreferrer" class="btn btn--dark">Abrir WhatsApp directo</a>
+            </div>
+          </div>
+
+          <div class="booking-card" data-reveal>
+            <div class="booking-progress" aria-hidden="true">
+              <div class="booking-progress__bar is-active"></div>
+              <div class="booking-progress__bar"></div>
+              <div class="booking-progress__bar"></div>
+            </div>
+
+            <!-- Step 1 -->
+            <div class="booking-step-pane is-active" data-step="1">
+              <h3>¿Qué estancia necesitas?</h3>
+              <p class="step-sub">Paso 1 de 3</p>
+              <div class="choice-grid">
+                <button type="button" class="choice-card is-selected" data-room="Habitación Doble (cama de matrimonio)">
+                  <strong>Habitación Doble</strong>
+                  <span>Cama de matrimonio y baño privado</span>
+                </button>
+                <button type="button" class="choice-card" data-room="Habitación Dos Camas (individuales)">
+                  <strong>Habitación Dos Camas</strong>
+                  <span>Dos camas individuales con cabeceros de forja</span>
+                </button>
+                <button type="button" class="choice-card" data-room="Varias habitaciones / Familia o grupo">
+                  <strong>Familia o grupo</strong>
+                  <span>Consultar combinación de habitaciones</span>
+                </button>
+                <button type="button" class="choice-card" data-room="Consulta general de disponibilidad">
+                  <strong>Consulta general</strong>
+                  <span>Información sobre fechas y llegada</span>
+                </button>
+              </div>
+              <div class="booking-nav">
+                <span></span>
+                <button type="button" class="btn btn--dark" data-booking-next>Continuar →</button>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="booking-step-pane" data-step="2">
+              <h3>Fechas y huéspedes</h3>
+              <p class="step-sub">Paso 2 de 3</p>
+              <div class="form-grid form-grid--2">
+                <div class="field">
+                  <label for="bk-checkin">Fecha de entrada</label>
+                  <input type="date" id="bk-checkin">
+                </div>
+                <div class="field">
+                  <label for="bk-checkout">Fecha de salida</label>
+                  <input type="date" id="bk-checkout">
+                </div>
+              </div>
+              <div class="form-grid" style="margin-top:14px;">
+                <div class="field">
+                  <label for="bk-guests">Número de personas</label>
+                  <select id="bk-guests">
+                    <option value="1 persona">1 persona</option>
+                    <option value="2 personas" selected>2 personas</option>
+                    <option value="3 personas">3 personas</option>
+                    <option value="4 o más personas">4 o más personas</option>
+                  </select>
+                </div>
+              </div>
+              <div class="booking-nav">
+                <button type="button" class="btn btn--outline-dark" data-booking-prev>← Atrás</button>
+                <button type="button" class="btn btn--dark" data-booking-next>Continuar →</button>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="booking-step-pane" data-step="3">
+              <h3>Envía tu solicitud por WhatsApp</h3>
+              <p class="step-sub">Paso 3 de 3</p>
+              <div class="summary-box" id="booking-summary"></div>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="bk-name">Tu nombre (opcional)</label>
+                  <input type="text" id="bk-name" placeholder="Ej. Carlos">
+                </div>
+                <div class="field">
+                  <label for="bk-notes">Hora estimada de llegada o comentario (opcional)</label>
+                  <textarea id="bk-notes" rows="2" placeholder="Ej. Llegamos sobre las 15:00"></textarea>
+                </div>
+              </div>
+              <div class="booking-nav">
+                <button type="button" class="btn btn--outline-dark" data-booking-prev>← Atrás</button>
+                <button type="button" class="btn btn--albero" id="booking-wa-submit" data-magnetic>Enviar por WhatsApp →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="azulejo-divider" aria-hidden="true"></div>
+
+    <!-- ======================================================================
+         8. INFORMACIÓN PRÁCTICA Y PREGUNTAS FRECUENTES (#informacion)
+         ====================================================================== -->
+    <section class="section section--cal grain-surface" id="informacion">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">Antes de venir</span>
+          <h2 class="display-title section-title">Información práctica</h2>
+        </div>
+
+        <div class="faq-layout">
+          <div class="info-box" data-reveal>
+            <div class="info-row">
+              <div class="info-row__k">Dirección</div>
+              <div class="info-row__v">Calle de ejemplo, 1 · Centro histórico</div>
+            </div>
+            <div class="info-row">
+              <div class="info-row__k">Teléfono y WhatsApp</div>
+              <div class="info-row__v"><a href="https://wa.me/34644629853">Escribir por WhatsApp</a></div>
+            </div>
+            <div class="info-row">
+              <div class="info-row__k">Horario de atención</div>
+              <div class="info-row__v">Lunes a domingo, de 7:00 a 0:30</div>
+            </div>
+            <div class="info-row">
+              <div class="info-row__k">Cómo llegar</div>
+              <div class="info-row__v"><a href="#entorno" style="color:var(--terracota);font-weight:600;">Consultar cómo llegar ↗</a></div>
+            </div>
+          </div>
+
+          <div class="faq-list" data-reveal>
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>¿Cómo puedo consultar disponibilidad o reservar?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-panel">
+                <p>Puedes usar el formulario de esta misma página para preparar tu mensaje de WhatsApp con fechas y personas, o escribirnos directamente por WhatsApp.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>¿Cuál es el horario de atención?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-panel">
+                <p>Atendemos todos los días de la semana, de lunes a domingo, desde las 7:00 hasta las 0:30. Si tu llegada es fuera de esa franja, avísanos por WhatsApp con antelación para coordinarlo.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>¿Dónde está exactamente el hostal?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-panel">
+                <p>Estamos en el Centro histórico, muy bien ubicados para moverte caminando.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>¿Las habitaciones tienen aire acondicionado y baño privado?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-panel">
+                <p>Sí, como puedes ver en las fotografías reales de esta web, hay habitaciones con aire acondicionado, ventilador de techo, televisión y baño privado con ducha negra y espejo retroiluminado. Indícanos tus preferencias al escribirnos.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER (Clean — zero agency credits)
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Tu Hostal</div>
+          <p class="footer-note">Alojamiento en el Centro histórico. Atención directa todos los días de 7:00 a 0:30.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Secciones</h4>
+          <ul>
+            <li><a href="#recorrido">Recorrido interior</a></li>
+            <li><a href="#estancias">Estancias y galería</a></li>
+            <li><a href="#equipamiento">Equipamiento</a></li>
+            <li><a href="#entorno">La ciudad a tus pies</a></li>
+            <li><a href="#reservar">Consultar disponibilidad</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto directo</h4>
+          <ul>
+            <li><a href="https://wa.me/34644629853">Contacto directo</a></li>
+            <li><a href="https://wa.me/34644629853" target="_blank" rel="noopener noreferrer">WhatsApp directo</a></li>
+            <li><a href="#entorno">Ubicación</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2027 Tu Hostal · Centro histórico</span>
+        <span>Página web de ejemplo</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile CTA Bar -->
+  <div class="mobile-sticky-bar" role="region" aria-label="Acciones rápidas de contacto">
+    <a href="https://wa.me/34644629853" target="_blank" rel="noopener noreferrer" class="btn btn--albero">WhatsApp</a>
+    <a href="https://wa.me/34644629853" class="btn btn--outline-light">Contactar</a>
+  </div>
+
+  <!-- Full-Screen Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Visor de fotografías">
+    <button type="button" class="lightbox__close" id="lightbox-close" aria-label="Cerrar visor">×</button>
+    <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" aria-label="Foto anterior">‹</button>
+    <div class="lightbox__img-wrap">
+      <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="">
+    </div>
+    <p class="lightbox__caption" id="lightbox-caption"></p>
+    <button type="button" class="lightbox__nav lightbox__nav--next" id="lightbox-next" aria-label="Foto siguiente">›</button>
+  </div>
+
+  <!-- Self-Contained Local Scripts (Zero CDN dependency) -->
+  <script src="./assets/js/three.min.js?v=20270102anon"></script>
+  <script src="./assets/js/gsap.min.js?v=20270102anon"></script>
+  <script src="./assets/js/ScrollTrigger.min.js?v=20270102anon"></script>
+  <script src="./assets/js/door-scene.js?v=20270102anon"></script>
+  <script src="./assets/js/app.js?v=20270102anon"></script>
+</body>
+</html>
